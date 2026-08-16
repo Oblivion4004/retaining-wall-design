@@ -1,0 +1,81 @@
+{
+  "categories": {
+    "INPUT": {
+      "description": "Direct workbook input or user-entered value.",
+      "engineering_implementation": false
+    },
+    "VALIDATION": {
+      "description": "Input validation, warnings, limits, or sanity checks.",
+      "engineering_implementation": false
+    },
+    "GEOMETRY": {
+      "description": "Wall geometry, elevations, dimensions, heights, or geometric relationships.",
+      "engineering_implementation": false
+    },
+    "MATERIAL": {
+      "description": "Concrete, reinforcement, cover, density, strength, or material properties.",
+      "engineering_implementation": false
+    },
+    "SOIL": {
+      "description": "Soil properties or soil-related intermediate values.",
+      "engineering_implementation": false
+    },
+    "EARTH_PRESSURE": {
+      "description": "Earth-pressure related calculations or intermediate values.",
+      "engineering_implementation": false
+    },
+    "WATER_PRESSURE": {
+      "description": "Groundwater or hydrostatic-pressure related calculations.",
+      "engineering_implementation": false
+    },
+    "SURCHARGE": {
+      "description": "Surcharge or externally applied lateral-load calculations.",
+      "engineering_implementation": false
+    },
+    "WEIGHT": {
+      "description": "Wall, soil, water, or other vertical weight calculations.",
+      "engineering_implementation": false
+    },
+    "STABILITY": {
+      "description": "Sliding, overturning, bearing, eccentricity, resultant, or related stability calculations.",
+      "engineering_implementation": false
+    },
+    "STRUCTURAL_DESIGN": {
+      "description": "Stem, toe, heel, base, shear key, reinforcement, shear, moment, or RCC design calculations.",
+      "engineering_implementation": false
+    },
+    "CRACK_WIDTH": {
+      "description": "Crack-width or serviceability calculations.",
+      "engineering_implementation": false
+    },
+    "SLENDERNESS": {
+      "description": "Slenderness, effective-height, effective-length, or stability-of-wall calculations.",
+      "engineering_implementation": false
+    },
+    "OUTPUT": {
+      "description": "Important calculated result or design status.",
+      "engineering_implementation": false
+    },
+    "DIAGRAM": {
+      "description": "Formula primarily associated with workbook diagram construction or display.",
+      "engineering_implementation": false
+    },
+    "INTERMEDIATE": {
+      "description": "Calculated intermediate value whose engineering role is not yet established.",
+      "engineering_implementation": false
+    },
+    "UNKNOWN": {
+      "description": "Formula whose engineering role cannot yet be established from workbook evidence.",
+      "engineering_implementation": false
+    }
+  },
+
+  "classification_policy": {
+    "do_not_infer_from_numeric_constants": true,
+    "do_not_claim_code_basis": true,
+    "do_not_translate_to_python": true,
+    "preserve_legacy_behavior": true,
+    "use_formula_and_workbook_context": true,
+    "uncertain_formulas_must_be_unknown": true
+  }
+}

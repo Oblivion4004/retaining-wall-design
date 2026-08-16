@@ -1,0 +1,26 @@
+[
+  {
+    "sheet": "STABILITY",
+    "cell": "K8",
+    "label_context": "Stability status message",
+    "formula": "=IF(...)",
+    "dependencies": [
+      "STABILITY!K8"
+    ],
+    "unit_if_identifiable": "TEXT",
+    "output_meaning": "Status text for stability check.",
+    "status_behavior": "PASS/FAIL style status message."
+  },
+  {
+    "sheet": "DESIGN",
+    "cell": "K7",
+    "label_context": "Design check status",
+    "formula": "=IF(...)",
+    "dependencies": [
+      "DESIGN!K7"
+    ],
+    "unit_if_identifiable": "TEXT",
+    "output_meaning": "Status text for design validity.",
+    "status_behavior": "OK / not valid messaging."
+  }
+]
