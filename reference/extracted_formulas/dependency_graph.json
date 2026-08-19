@@ -1,0 +1,6958 @@
+[
+  {
+    "source": "DATA!I4",
+    "formula_id": "DATA-F-0001",
+    "references": []
+  },
+  {
+    "source": "DATA!K7",
+    "formula_id": "DATA-F-0002",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!K8",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!K7",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DATA!L12",
+    "formula_id": "DATA-F-0003",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!K8",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DATA!L13",
+    "formula_id": "DATA-F-0004",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!K7",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DATA!L14",
+    "formula_id": "DATA-F-0005",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!K60",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DATA!L26",
+    "formula_id": "DATA-F-0006",
+    "references": []
+  },
+  {
+    "source": "DATA!L29",
+    "formula_id": "DATA-F-0007",
+    "references": []
+  },
+  {
+    "source": "DATA!L30",
+    "formula_id": "DATA-F-0008",
+    "references": []
+  },
+  {
+    "source": "DATA!L31",
+    "formula_id": "DATA-F-0009",
+    "references": []
+  },
+  {
+    "source": "DATA!J40",
+    "formula_id": "DATA-F-0010",
+    "references": []
+  },
+  {
+    "source": "DATA!K40",
+    "formula_id": "DATA-F-0011",
+    "references": []
+  },
+  {
+    "source": "DATA!M48",
+    "formula_id": "DATA-F-0012",
+    "references": []
+  },
+  {
+    "source": "DATA!M50",
+    "formula_id": "DATA-F-0013",
+    "references": []
+  },
+  {
+    "source": "DATA!N50",
+    "formula_id": "DATA-F-0014",
+    "references": []
+  },
+  {
+    "source": "DATA!F53",
+    "formula_id": "DATA-F-0015",
+    "references": []
+  },
+  {
+    "source": "DATA!I53",
+    "formula_id": "DATA-F-0016",
+    "references": []
+  },
+  {
+    "source": "DATA!F54",
+    "formula_id": "DATA-F-0017",
+    "references": []
+  },
+  {
+    "source": "DATA!G54",
+    "formula_id": "DATA-F-0018",
+    "references": []
+  },
+  {
+    "source": "DATA!D57",
+    "formula_id": "DATA-F-0019",
+    "references": []
+  },
+  {
+    "source": "DATA!F57",
+    "formula_id": "DATA-F-0020",
+    "references": []
+  },
+  {
+    "source": "DATA!H57",
+    "formula_id": "DATA-F-0021",
+    "references": []
+  },
+  {
+    "source": "DATA!D58",
+    "formula_id": "DATA-F-0022",
+    "references": []
+  },
+  {
+    "source": "DATA!F58",
+    "formula_id": "DATA-F-0023",
+    "references": []
+  },
+  {
+    "source": "DATA!H58",
+    "formula_id": "DATA-F-0024",
+    "references": []
+  },
+  {
+    "source": "DATA!D59",
+    "formula_id": "DATA-F-0025",
+    "references": []
+  },
+  {
+    "source": "DATA!F59",
+    "formula_id": "DATA-F-0026",
+    "references": []
+  },
+  {
+    "source": "DATA!H59",
+    "formula_id": "DATA-F-0027",
+    "references": []
+  },
+  {
+    "source": "DATA!D60",
+    "formula_id": "DATA-F-0028",
+    "references": []
+  },
+  {
+    "source": "DATA!F60",
+    "formula_id": "DATA-F-0029",
+    "references": []
+  },
+  {
+    "source": "DATA!H60",
+    "formula_id": "DATA-F-0030",
+    "references": []
+  },
+  {
+    "source": "DATA!D61",
+    "formula_id": "DATA-F-0031",
+    "references": []
+  },
+  {
+    "source": "DATA!F61",
+    "formula_id": "DATA-F-0032",
+    "references": []
+  },
+  {
+    "source": "DATA!H61",
+    "formula_id": "DATA-F-0033",
+    "references": []
+  },
+  {
+    "source": "DATA!D62",
+    "formula_id": "DATA-F-0034",
+    "references": []
+  },
+  {
+    "source": "DATA!F62",
+    "formula_id": "DATA-F-0035",
+    "references": []
+  },
+  {
+    "source": "DATA!H62",
+    "formula_id": "DATA-F-0036",
+    "references": []
+  },
+  {
+    "source": "DATA!D63",
+    "formula_id": "DATA-F-0037",
+    "references": [
+      {
+        "referenced_cell": "DATA!D57:D62",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DATA!H63",
+    "formula_id": "DATA-F-0038",
+    "references": [
+      {
+        "referenced_cell": "DATA!H57:H62",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DATA!L63",
+    "formula_id": "DATA-F-0039",
+    "references": [
+      {
+        "referenced_cell": "WEIGHT!J22",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!C2",
+    "formula_id": "STABILITY-F-0001",
+    "references": [
+      {
+        "referenced_cell": "DATA!C2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!H2",
+    "formula_id": "STABILITY-F-0002",
+    "references": [
+      {
+        "referenced_cell": "DATA!H2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!C3",
+    "formula_id": "STABILITY-F-0003",
+    "references": [
+      {
+        "referenced_cell": "DATA!C3",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!C4",
+    "formula_id": "STABILITY-F-0004",
+    "references": [
+      {
+        "referenced_cell": "DATA!C4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!H4",
+    "formula_id": "STABILITY-F-0005",
+    "references": [
+      {
+        "referenced_cell": "DATA!H4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!I4",
+    "formula_id": "STABILITY-F-0006",
+    "references": [
+      {
+        "referenced_cell": "DATA!I4",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!K4",
+    "formula_id": "STABILITY-F-0007",
+    "references": [
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!C5",
+    "formula_id": "STABILITY-F-0008",
+    "references": [
+      {
+        "referenced_cell": "DATA!C5",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!C6",
+    "formula_id": "STABILITY-F-0009",
+    "references": [
+      {
+        "referenced_cell": "DATA!C6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!H6",
+    "formula_id": "STABILITY-F-0010",
+    "references": [
+      {
+        "referenced_cell": "DATA!H6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!I6",
+    "formula_id": "STABILITY-F-0011",
+    "references": [
+      {
+        "referenced_cell": "DATA!I6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!K6",
+    "formula_id": "STABILITY-F-0012",
+    "references": [
+      {
+        "referenced_cell": "DATA!K6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!K8",
+    "formula_id": "STABILITY-F-0013",
+    "references": []
+  },
+  {
+    "source": "STABILITY!L8",
+    "formula_id": "STABILITY-F-0014",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M15",
+    "formula_id": "STABILITY-F-0015",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M16",
+    "formula_id": "STABILITY-F-0016",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M17",
+    "formula_id": "STABILITY-F-0017",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N18",
+    "formula_id": "STABILITY-F-0018",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N19",
+    "formula_id": "STABILITY-F-0019",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N20",
+    "formula_id": "STABILITY-F-0020",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N21",
+    "formula_id": "STABILITY-F-0021",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M23",
+    "formula_id": "STABILITY-F-0022",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N23",
+    "formula_id": "STABILITY-F-0023",
+    "references": []
+  },
+  {
+    "source": "STABILITY!O23",
+    "formula_id": "STABILITY-F-0024",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M24",
+    "formula_id": "STABILITY-F-0025",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N24",
+    "formula_id": "STABILITY-F-0026",
+    "references": []
+  },
+  {
+    "source": "STABILITY!O24",
+    "formula_id": "STABILITY-F-0027",
+    "references": []
+  },
+  {
+    "source": "STABILITY!P24",
+    "formula_id": "STABILITY-F-0028",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M25",
+    "formula_id": "STABILITY-F-0029",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N25",
+    "formula_id": "STABILITY-F-0030",
+    "references": []
+  },
+  {
+    "source": "STABILITY!O25",
+    "formula_id": "STABILITY-F-0031",
+    "references": []
+  },
+  {
+    "source": "STABILITY!P25",
+    "formula_id": "STABILITY-F-0032",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C26",
+    "formula_id": "STABILITY-F-0033",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D26",
+    "formula_id": "STABILITY-F-0034",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E26",
+    "formula_id": "STABILITY-F-0035",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F26",
+    "formula_id": "STABILITY-F-0036",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G26",
+    "formula_id": "STABILITY-F-0037",
+    "references": []
+  },
+  {
+    "source": "STABILITY!H26",
+    "formula_id": "STABILITY-F-0038",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I26",
+    "formula_id": "STABILITY-F-0039",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M26",
+    "formula_id": "STABILITY-F-0040",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N26",
+    "formula_id": "STABILITY-F-0041",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C27",
+    "formula_id": "STABILITY-F-0042",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D27",
+    "formula_id": "STABILITY-F-0043",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E27",
+    "formula_id": "STABILITY-F-0044",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F27",
+    "formula_id": "STABILITY-F-0045",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G27",
+    "formula_id": "STABILITY-F-0046",
+    "references": []
+  },
+  {
+    "source": "STABILITY!H27",
+    "formula_id": "STABILITY-F-0047",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I27",
+    "formula_id": "STABILITY-F-0048",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M27",
+    "formula_id": "STABILITY-F-0049",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N27",
+    "formula_id": "STABILITY-F-0050",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C28",
+    "formula_id": "STABILITY-F-0051",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D28",
+    "formula_id": "STABILITY-F-0052",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E28",
+    "formula_id": "STABILITY-F-0053",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F28",
+    "formula_id": "STABILITY-F-0054",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G28",
+    "formula_id": "STABILITY-F-0055",
+    "references": []
+  },
+  {
+    "source": "STABILITY!H28",
+    "formula_id": "STABILITY-F-0056",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I28",
+    "formula_id": "STABILITY-F-0057",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M28",
+    "formula_id": "STABILITY-F-0058",
+    "references": []
+  },
+  {
+    "source": "STABILITY!N28",
+    "formula_id": "STABILITY-F-0059",
+    "references": []
+  },
+  {
+    "source": "STABILITY!O28",
+    "formula_id": "STABILITY-F-0060",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C29",
+    "formula_id": "STABILITY-F-0061",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D29",
+    "formula_id": "STABILITY-F-0062",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E29",
+    "formula_id": "STABILITY-F-0063",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F29",
+    "formula_id": "STABILITY-F-0064",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G29",
+    "formula_id": "STABILITY-F-0065",
+    "references": []
+  },
+  {
+    "source": "STABILITY!H29",
+    "formula_id": "STABILITY-F-0066",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I29",
+    "formula_id": "STABILITY-F-0067",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C30",
+    "formula_id": "STABILITY-F-0068",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D30",
+    "formula_id": "STABILITY-F-0069",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E30",
+    "formula_id": "STABILITY-F-0070",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F30",
+    "formula_id": "STABILITY-F-0071",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G30",
+    "formula_id": "STABILITY-F-0072",
+    "references": []
+  },
+  {
+    "source": "STABILITY!H30",
+    "formula_id": "STABILITY-F-0073",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I30",
+    "formula_id": "STABILITY-F-0074",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C31",
+    "formula_id": "STABILITY-F-0075",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D31",
+    "formula_id": "STABILITY-F-0076",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E31",
+    "formula_id": "STABILITY-F-0077",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F31",
+    "formula_id": "STABILITY-F-0078",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G31",
+    "formula_id": "STABILITY-F-0079",
+    "references": []
+  },
+  {
+    "source": "STABILITY!H31",
+    "formula_id": "STABILITY-F-0080",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I31",
+    "formula_id": "STABILITY-F-0081",
+    "references": []
+  },
+  {
+    "source": "STABILITY!C32",
+    "formula_id": "STABILITY-F-0082",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!C26:C31",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!E32",
+    "formula_id": "STABILITY-F-0083",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E26:E31",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!F32",
+    "formula_id": "STABILITY-F-0084",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!F26:F31",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!G32",
+    "formula_id": "STABILITY-F-0085",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G26:G31",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!H32",
+    "formula_id": "STABILITY-F-0086",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H26:H31",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!I32",
+    "formula_id": "STABILITY-F-0087",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!I26:I31",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!J35",
+    "formula_id": "STABILITY-F-0088",
+    "references": []
+  },
+  {
+    "source": "STABILITY!J36",
+    "formula_id": "STABILITY-F-0089",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D39",
+    "formula_id": "STABILITY-F-0090",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E39",
+    "formula_id": "STABILITY-F-0091",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F39",
+    "formula_id": "STABILITY-F-0092",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D40",
+    "formula_id": "STABILITY-F-0093",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E40",
+    "formula_id": "STABILITY-F-0094",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F40",
+    "formula_id": "STABILITY-F-0095",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D41",
+    "formula_id": "STABILITY-F-0096",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F41",
+    "formula_id": "STABILITY-F-0097",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D42",
+    "formula_id": "STABILITY-F-0098",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E42",
+    "formula_id": "STABILITY-F-0099",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F42",
+    "formula_id": "STABILITY-F-0100",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D43",
+    "formula_id": "STABILITY-F-0101",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E43",
+    "formula_id": "STABILITY-F-0102",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F43",
+    "formula_id": "STABILITY-F-0103",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D44",
+    "formula_id": "STABILITY-F-0104",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E44",
+    "formula_id": "STABILITY-F-0105",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F44",
+    "formula_id": "STABILITY-F-0106",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D45",
+    "formula_id": "STABILITY-F-0107",
+    "references": []
+  },
+  {
+    "source": "STABILITY!E45",
+    "formula_id": "STABILITY-F-0108",
+    "references": []
+  },
+  {
+    "source": "STABILITY!F45",
+    "formula_id": "STABILITY-F-0109",
+    "references": []
+  },
+  {
+    "source": "STABILITY!D46",
+    "formula_id": "STABILITY-F-0110",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!D39:D45",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!G46",
+    "formula_id": "STABILITY-F-0111",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!F39:F45",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "STABILITY!G48",
+    "formula_id": "STABILITY-F-0112",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G50",
+    "formula_id": "STABILITY-F-0113",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G52",
+    "formula_id": "STABILITY-F-0114",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G53",
+    "formula_id": "STABILITY-F-0115",
+    "references": []
+  },
+  {
+    "source": "STABILITY!J53",
+    "formula_id": "STABILITY-F-0116",
+    "references": []
+  },
+  {
+    "source": "STABILITY!K53",
+    "formula_id": "STABILITY-F-0117",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G57",
+    "formula_id": "STABILITY-F-0118",
+    "references": []
+  },
+  {
+    "source": "STABILITY!G58",
+    "formula_id": "STABILITY-F-0119",
+    "references": []
+  },
+  {
+    "source": "STABILITY!I60",
+    "formula_id": "STABILITY-F-0120",
+    "references": []
+  },
+  {
+    "source": "STABILITY!J60",
+    "formula_id": "STABILITY-F-0121",
+    "references": []
+  },
+  {
+    "source": "STABILITY!K60",
+    "formula_id": "STABILITY-F-0122",
+    "references": []
+  },
+  {
+    "source": "STABILITY!M60",
+    "formula_id": "STABILITY-F-0123",
+    "references": []
+  },
+  {
+    "source": "STABILITY!J62",
+    "formula_id": "STABILITY-F-0124",
+    "references": []
+  },
+  {
+    "source": "DESIGN!C2",
+    "formula_id": "DESIGN-F-0001",
+    "references": [
+      {
+        "referenced_cell": "DATA!C2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C3",
+    "formula_id": "DESIGN-F-0002",
+    "references": [
+      {
+        "referenced_cell": "DATA!C3",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C4",
+    "formula_id": "DESIGN-F-0003",
+    "references": [
+      {
+        "referenced_cell": "DATA!C4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H4",
+    "formula_id": "DESIGN-F-0004",
+    "references": [
+      {
+        "referenced_cell": "DATA!H4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I4",
+    "formula_id": "DESIGN-F-0005",
+    "references": [
+      {
+        "referenced_cell": "DATA!I4",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!K4",
+    "formula_id": "DESIGN-F-0006",
+    "references": [
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C5",
+    "formula_id": "DESIGN-F-0007",
+    "references": [
+      {
+        "referenced_cell": "DATA!C5",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C6",
+    "formula_id": "DESIGN-F-0008",
+    "references": [
+      {
+        "referenced_cell": "DATA!C6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H6",
+    "formula_id": "DESIGN-F-0009",
+    "references": [
+      {
+        "referenced_cell": "DATA!H6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I6",
+    "formula_id": "DESIGN-F-0010",
+    "references": [
+      {
+        "referenced_cell": "DATA!I6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!K6",
+    "formula_id": "DESIGN-F-0011",
+    "references": [
+      {
+        "referenced_cell": "DATA!K6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!K7",
+    "formula_id": "DESIGN-F-0012",
+    "references": []
+  },
+  {
+    "source": "DESIGN!L7",
+    "formula_id": "DESIGN-F-0013",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G10",
+    "formula_id": "DESIGN-F-0014",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I10",
+    "formula_id": "DESIGN-F-0015",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J10",
+    "formula_id": "DESIGN-F-0016",
+    "references": []
+  },
+  {
+    "source": "DESIGN!C14",
+    "formula_id": "DESIGN-F-0017",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E14",
+    "formula_id": "DESIGN-F-0018",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F14",
+    "formula_id": "DESIGN-F-0019",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E26",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G14",
+    "formula_id": "DESIGN-F-0020",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G26",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H14",
+    "formula_id": "DESIGN-F-0021",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H26",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C15",
+    "formula_id": "DESIGN-F-0022",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E15",
+    "formula_id": "DESIGN-F-0023",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F15",
+    "formula_id": "DESIGN-F-0024",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E27",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G15",
+    "formula_id": "DESIGN-F-0025",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G27",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H15",
+    "formula_id": "DESIGN-F-0026",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H27",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C16",
+    "formula_id": "DESIGN-F-0027",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E16",
+    "formula_id": "DESIGN-F-0028",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F16",
+    "formula_id": "DESIGN-F-0029",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G16",
+    "formula_id": "DESIGN-F-0030",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H16",
+    "formula_id": "DESIGN-F-0031",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C17",
+    "formula_id": "DESIGN-F-0032",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E17",
+    "formula_id": "DESIGN-F-0033",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F17",
+    "formula_id": "DESIGN-F-0034",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E29",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G17",
+    "formula_id": "DESIGN-F-0035",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G29",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H17",
+    "formula_id": "DESIGN-F-0036",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H29",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C18",
+    "formula_id": "DESIGN-F-0037",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E18",
+    "formula_id": "DESIGN-F-0038",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F18",
+    "formula_id": "DESIGN-F-0039",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E30",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G18",
+    "formula_id": "DESIGN-F-0040",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G30",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H18",
+    "formula_id": "DESIGN-F-0041",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H30",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C19",
+    "formula_id": "DESIGN-F-0042",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E19",
+    "formula_id": "DESIGN-F-0043",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F19",
+    "formula_id": "DESIGN-F-0044",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E31",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G19",
+    "formula_id": "DESIGN-F-0045",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G31",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H19",
+    "formula_id": "DESIGN-F-0046",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!H31",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C20",
+    "formula_id": "DESIGN-F-0047",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!C14:C19",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!E20",
+    "formula_id": "DESIGN-F-0048",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!E14:E19",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!F20",
+    "formula_id": "DESIGN-F-0049",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F14:F19",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G20",
+    "formula_id": "DESIGN-F-0050",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!G14:G19",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H20",
+    "formula_id": "DESIGN-F-0051",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!H14:H19",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!F25",
+    "formula_id": "DESIGN-F-0052",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!O147",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!F26",
+    "formula_id": "DESIGN-F-0053",
+    "references": []
+  },
+  {
+    "source": "DESIGN!L27",
+    "formula_id": "DESIGN-F-0054",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F28",
+    "formula_id": "DESIGN-F-0055",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!I32",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!F29",
+    "formula_id": "DESIGN-F-0056",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F30",
+    "formula_id": "DESIGN-F-0057",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F32",
+    "formula_id": "DESIGN-F-0058",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F33",
+    "formula_id": "DESIGN-F-0059",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E37",
+    "formula_id": "DESIGN-F-0060",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G37",
+    "formula_id": "DESIGN-F-0061",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N37",
+    "formula_id": "DESIGN-F-0062",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P37",
+    "formula_id": "DESIGN-F-0063",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N38",
+    "formula_id": "DESIGN-F-0064",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P38",
+    "formula_id": "DESIGN-F-0065",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F39",
+    "formula_id": "DESIGN-F-0066",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H39",
+    "formula_id": "DESIGN-F-0067",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J39",
+    "formula_id": "DESIGN-F-0068",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N39",
+    "formula_id": "DESIGN-F-0069",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P39",
+    "formula_id": "DESIGN-F-0070",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E40",
+    "formula_id": "DESIGN-F-0071",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F40",
+    "formula_id": "DESIGN-F-0072",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G40",
+    "formula_id": "DESIGN-F-0073",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H40",
+    "formula_id": "DESIGN-F-0074",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J40",
+    "formula_id": "DESIGN-F-0075",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N40",
+    "formula_id": "DESIGN-F-0076",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P40",
+    "formula_id": "DESIGN-F-0077",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E41",
+    "formula_id": "DESIGN-F-0078",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G41",
+    "formula_id": "DESIGN-F-0079",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J41",
+    "formula_id": "DESIGN-F-0080",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N41",
+    "formula_id": "DESIGN-F-0081",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P41",
+    "formula_id": "DESIGN-F-0082",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E42",
+    "formula_id": "DESIGN-F-0083",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G42",
+    "formula_id": "DESIGN-F-0084",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N42",
+    "formula_id": "DESIGN-F-0085",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P42",
+    "formula_id": "DESIGN-F-0086",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E43",
+    "formula_id": "DESIGN-F-0087",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G43",
+    "formula_id": "DESIGN-F-0088",
+    "references": []
+  },
+  {
+    "source": "DESIGN!L43",
+    "formula_id": "DESIGN-F-0089",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N43",
+    "formula_id": "DESIGN-F-0090",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P43",
+    "formula_id": "DESIGN-F-0091",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E44",
+    "formula_id": "DESIGN-F-0092",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F44",
+    "formula_id": "DESIGN-F-0093",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G44",
+    "formula_id": "DESIGN-F-0094",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H44",
+    "formula_id": "DESIGN-F-0095",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J44",
+    "formula_id": "DESIGN-F-0096",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N44",
+    "formula_id": "DESIGN-F-0097",
+    "references": []
+  },
+  {
+    "source": "DESIGN!P44",
+    "formula_id": "DESIGN-F-0098",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E47",
+    "formula_id": "DESIGN-F-0099",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H47",
+    "formula_id": "DESIGN-F-0100",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I47",
+    "formula_id": "DESIGN-F-0101",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E48",
+    "formula_id": "DESIGN-F-0102",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G48",
+    "formula_id": "DESIGN-F-0103",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E49",
+    "formula_id": "DESIGN-F-0104",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G49",
+    "formula_id": "DESIGN-F-0105",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E50",
+    "formula_id": "DESIGN-F-0106",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F50",
+    "formula_id": "DESIGN-F-0107",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G50",
+    "formula_id": "DESIGN-F-0108",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H50",
+    "formula_id": "DESIGN-F-0109",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J50",
+    "formula_id": "DESIGN-F-0110",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E52",
+    "formula_id": "DESIGN-F-0111",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!$C$10",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H52",
+    "formula_id": "DESIGN-F-0112",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!$C$17",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!E53",
+    "formula_id": "DESIGN-F-0113",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!C15",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H53",
+    "formula_id": "DESIGN-F-0114",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!$C$16",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I53",
+    "formula_id": "DESIGN-F-0115",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J53",
+    "formula_id": "DESIGN-F-0116",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D59",
+    "formula_id": "DESIGN-F-0117",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E59",
+    "formula_id": "DESIGN-F-0118",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F59",
+    "formula_id": "DESIGN-F-0119",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G59",
+    "formula_id": "DESIGN-F-0120",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H59",
+    "formula_id": "DESIGN-F-0121",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J59",
+    "formula_id": "DESIGN-F-0122",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D60",
+    "formula_id": "DESIGN-F-0123",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E60",
+    "formula_id": "DESIGN-F-0124",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F60",
+    "formula_id": "DESIGN-F-0125",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G60",
+    "formula_id": "DESIGN-F-0126",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H60",
+    "formula_id": "DESIGN-F-0127",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J60",
+    "formula_id": "DESIGN-F-0128",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D61",
+    "formula_id": "DESIGN-F-0129",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G61",
+    "formula_id": "DESIGN-F-0130",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H61",
+    "formula_id": "DESIGN-F-0131",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J61",
+    "formula_id": "DESIGN-F-0132",
+    "references": []
+  },
+  {
+    "source": "DESIGN!S64",
+    "formula_id": "DESIGN-F-0133",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E32",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C65",
+    "formula_id": "DESIGN-F-0134",
+    "references": [
+      {
+        "referenced_cell": "DATA!C2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!S65",
+    "formula_id": "DESIGN-F-0135",
+    "references": []
+  },
+  {
+    "source": "DESIGN!C66",
+    "formula_id": "DESIGN-F-0136",
+    "references": [
+      {
+        "referenced_cell": "DATA!C3",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C67",
+    "formula_id": "DESIGN-F-0137",
+    "references": [
+      {
+        "referenced_cell": "DATA!C4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H67",
+    "formula_id": "DESIGN-F-0138",
+    "references": [
+      {
+        "referenced_cell": "DATA!H4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I67",
+    "formula_id": "DESIGN-F-0139",
+    "references": [
+      {
+        "referenced_cell": "DATA!I4",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!K67",
+    "formula_id": "DESIGN-F-0140",
+    "references": [
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!C68",
+    "formula_id": "DESIGN-F-0141",
+    "references": [
+      {
+        "referenced_cell": "DATA!C5",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!T68",
+    "formula_id": "DESIGN-F-0142",
+    "references": []
+  },
+  {
+    "source": "DESIGN!C69",
+    "formula_id": "DESIGN-F-0143",
+    "references": [
+      {
+        "referenced_cell": "DATA!C6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!H69",
+    "formula_id": "DESIGN-F-0144",
+    "references": [
+      {
+        "referenced_cell": "DATA!H6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I69",
+    "formula_id": "DESIGN-F-0145",
+    "references": [
+      {
+        "referenced_cell": "DATA!I6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!K69",
+    "formula_id": "DESIGN-F-0146",
+    "references": [
+      {
+        "referenced_cell": "DATA!K6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!T69",
+    "formula_id": "DESIGN-F-0147",
+    "references": []
+  },
+  {
+    "source": "DESIGN!T70",
+    "formula_id": "DESIGN-F-0148",
+    "references": []
+  },
+  {
+    "source": "DESIGN!T71",
+    "formula_id": "DESIGN-F-0149",
+    "references": []
+  },
+  {
+    "source": "DESIGN!T72",
+    "formula_id": "DESIGN-F-0150",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D73",
+    "formula_id": "DESIGN-F-0151",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!V77",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D42",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D43",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D44",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D45",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!T73",
+    "formula_id": "DESIGN-F-0152",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D74",
+    "formula_id": "DESIGN-F-0153",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!P77",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D42",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D43",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D44",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D45",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!F74",
+    "formula_id": "DESIGN-F-0154",
+    "references": []
+  },
+  {
+    "source": "DESIGN!T74",
+    "formula_id": "DESIGN-F-0155",
+    "references": []
+  },
+  {
+    "source": "DESIGN!T75",
+    "formula_id": "DESIGN-F-0156",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!T68:T74",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G76",
+    "formula_id": "DESIGN-F-0157",
+    "references": []
+  },
+  {
+    "source": "DESIGN!S77",
+    "formula_id": "DESIGN-F-0158",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I78",
+    "formula_id": "DESIGN-F-0159",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J78",
+    "formula_id": "DESIGN-F-0160",
+    "references": []
+  },
+  {
+    "source": "DESIGN!S78",
+    "formula_id": "DESIGN-F-0161",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G48",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!S64",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!G49",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DESIGN!S65",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!G50",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!U78",
+    "formula_id": "DESIGN-F-0162",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G79",
+    "formula_id": "DESIGN-F-0163",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I79",
+    "formula_id": "DESIGN-F-0164",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J79",
+    "formula_id": "DESIGN-F-0165",
+    "references": []
+  },
+  {
+    "source": "DESIGN!S80",
+    "formula_id": "DESIGN-F-0166",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!G53",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G81",
+    "formula_id": "DESIGN-F-0167",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N81",
+    "formula_id": "DESIGN-F-0168",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G82",
+    "formula_id": "DESIGN-F-0169",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N82",
+    "formula_id": "DESIGN-F-0170",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G83",
+    "formula_id": "DESIGN-F-0171",
+    "references": []
+  },
+  {
+    "source": "DESIGN!L83",
+    "formula_id": "DESIGN-F-0172",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N83",
+    "formula_id": "DESIGN-F-0173",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G84",
+    "formula_id": "DESIGN-F-0174",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I84",
+    "formula_id": "DESIGN-F-0175",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J84",
+    "formula_id": "DESIGN-F-0176",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N84",
+    "formula_id": "DESIGN-F-0177",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N85",
+    "formula_id": "DESIGN-F-0178",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G86",
+    "formula_id": "DESIGN-F-0179",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N86",
+    "formula_id": "DESIGN-F-0180",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G87",
+    "formula_id": "DESIGN-F-0181",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N87",
+    "formula_id": "DESIGN-F-0182",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G88",
+    "formula_id": "DESIGN-F-0183",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I88",
+    "formula_id": "DESIGN-F-0184",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J88",
+    "formula_id": "DESIGN-F-0185",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N88",
+    "formula_id": "DESIGN-F-0186",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D91",
+    "formula_id": "DESIGN-F-0187",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!C21",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G91",
+    "formula_id": "DESIGN-F-0188",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!C28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!D92",
+    "formula_id": "DESIGN-F-0189",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!C26",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G92",
+    "formula_id": "DESIGN-F-0190",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!C27",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I92",
+    "formula_id": "DESIGN-F-0191",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J92",
+    "formula_id": "DESIGN-F-0192",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D96",
+    "formula_id": "DESIGN-F-0193",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!S77",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D42",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D39",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D40",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D43",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D44",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!D45",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!D97",
+    "formula_id": "DESIGN-F-0194",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E32",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!F97",
+    "formula_id": "DESIGN-F-0195",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G99",
+    "formula_id": "DESIGN-F-0196",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I101",
+    "formula_id": "DESIGN-F-0197",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J101",
+    "formula_id": "DESIGN-F-0198",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G102",
+    "formula_id": "DESIGN-F-0199",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I102",
+    "formula_id": "DESIGN-F-0200",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J102",
+    "formula_id": "DESIGN-F-0201",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G104",
+    "formula_id": "DESIGN-F-0202",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N104",
+    "formula_id": "DESIGN-F-0203",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G105",
+    "formula_id": "DESIGN-F-0204",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N105",
+    "formula_id": "DESIGN-F-0205",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G106",
+    "formula_id": "DESIGN-F-0206",
+    "references": []
+  },
+  {
+    "source": "DESIGN!L106",
+    "formula_id": "DESIGN-F-0207",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N106",
+    "formula_id": "DESIGN-F-0208",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G107",
+    "formula_id": "DESIGN-F-0209",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I107",
+    "formula_id": "DESIGN-F-0210",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J107",
+    "formula_id": "DESIGN-F-0211",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N107",
+    "formula_id": "DESIGN-F-0212",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N108",
+    "formula_id": "DESIGN-F-0213",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G109",
+    "formula_id": "DESIGN-F-0214",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N109",
+    "formula_id": "DESIGN-F-0215",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G110",
+    "formula_id": "DESIGN-F-0216",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N110",
+    "formula_id": "DESIGN-F-0217",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G111",
+    "formula_id": "DESIGN-F-0218",
+    "references": []
+  },
+  {
+    "source": "DESIGN!I111",
+    "formula_id": "DESIGN-F-0219",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J111",
+    "formula_id": "DESIGN-F-0220",
+    "references": []
+  },
+  {
+    "source": "DESIGN!N111",
+    "formula_id": "DESIGN-F-0221",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D114",
+    "formula_id": "DESIGN-F-0222",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!F21",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G114",
+    "formula_id": "DESIGN-F-0223",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!F28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!D115",
+    "formula_id": "DESIGN-F-0224",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!F26",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!G115",
+    "formula_id": "DESIGN-F-0225",
+    "references": [
+      {
+        "referenced_cell": "Crackwidth!F27",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "DESIGN!I115",
+    "formula_id": "DESIGN-F-0226",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J115",
+    "formula_id": "DESIGN-F-0227",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D121",
+    "formula_id": "DESIGN-F-0228",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G121",
+    "formula_id": "DESIGN-F-0229",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H121",
+    "formula_id": "DESIGN-F-0230",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J121",
+    "formula_id": "DESIGN-F-0231",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D122",
+    "formula_id": "DESIGN-F-0232",
+    "references": []
+  },
+  {
+    "source": "DESIGN!E122",
+    "formula_id": "DESIGN-F-0233",
+    "references": []
+  },
+  {
+    "source": "DESIGN!F122",
+    "formula_id": "DESIGN-F-0234",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G122",
+    "formula_id": "DESIGN-F-0235",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H122",
+    "formula_id": "DESIGN-F-0236",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J122",
+    "formula_id": "DESIGN-F-0237",
+    "references": []
+  },
+  {
+    "source": "DESIGN!D123",
+    "formula_id": "DESIGN-F-0238",
+    "references": []
+  },
+  {
+    "source": "DESIGN!G123",
+    "formula_id": "DESIGN-F-0239",
+    "references": []
+  },
+  {
+    "source": "DESIGN!H123",
+    "formula_id": "DESIGN-F-0240",
+    "references": []
+  },
+  {
+    "source": "DESIGN!J123",
+    "formula_id": "DESIGN-F-0241",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!C2",
+    "formula_id": "WEIGHT-F-0001",
+    "references": [
+      {
+        "referenced_cell": "DATA!C2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!C3",
+    "formula_id": "WEIGHT-F-0002",
+    "references": [
+      {
+        "referenced_cell": "DATA!C3",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!C4",
+    "formula_id": "WEIGHT-F-0003",
+    "references": [
+      {
+        "referenced_cell": "DATA!C4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!H4",
+    "formula_id": "WEIGHT-F-0004",
+    "references": [
+      {
+        "referenced_cell": "DATA!H4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!I4",
+    "formula_id": "WEIGHT-F-0005",
+    "references": [
+      {
+        "referenced_cell": "DATA!I4",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!K4",
+    "formula_id": "WEIGHT-F-0006",
+    "references": [
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!C5",
+    "formula_id": "WEIGHT-F-0007",
+    "references": [
+      {
+        "referenced_cell": "DATA!C5",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!C6",
+    "formula_id": "WEIGHT-F-0008",
+    "references": [
+      {
+        "referenced_cell": "DATA!C6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!H6",
+    "formula_id": "WEIGHT-F-0009",
+    "references": [
+      {
+        "referenced_cell": "DATA!H6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!I6",
+    "formula_id": "WEIGHT-F-0010",
+    "references": [
+      {
+        "referenced_cell": "DATA!I6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!K6",
+    "formula_id": "WEIGHT-F-0011",
+    "references": [
+      {
+        "referenced_cell": "DATA!K6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!E12",
+    "formula_id": "WEIGHT-F-0012",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!F12",
+    "formula_id": "WEIGHT-F-0013",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!G12",
+    "formula_id": "WEIGHT-F-0014",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!H12",
+    "formula_id": "WEIGHT-F-0015",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!I12",
+    "formula_id": "WEIGHT-F-0016",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J12",
+    "formula_id": "WEIGHT-F-0017",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E13",
+    "formula_id": "WEIGHT-F-0018",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!F13",
+    "formula_id": "WEIGHT-F-0019",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!G13",
+    "formula_id": "WEIGHT-F-0020",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!H13",
+    "formula_id": "WEIGHT-F-0021",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!I13",
+    "formula_id": "WEIGHT-F-0022",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J13",
+    "formula_id": "WEIGHT-F-0023",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E14",
+    "formula_id": "WEIGHT-F-0024",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F61",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!F14",
+    "formula_id": "WEIGHT-F-0025",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!G14",
+    "formula_id": "WEIGHT-F-0026",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!E61",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!I14",
+    "formula_id": "WEIGHT-F-0027",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J14",
+    "formula_id": "WEIGHT-F-0028",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E16",
+    "formula_id": "WEIGHT-F-0029",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F121",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!F16",
+    "formula_id": "WEIGHT-F-0030",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D121",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!G16",
+    "formula_id": "WEIGHT-F-0031",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!E121",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!H16",
+    "formula_id": "WEIGHT-F-0032",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!I16",
+    "formula_id": "WEIGHT-F-0033",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J16",
+    "formula_id": "WEIGHT-F-0034",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E17",
+    "formula_id": "WEIGHT-F-0035",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F122",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!F17",
+    "formula_id": "WEIGHT-F-0036",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D122",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!G17",
+    "formula_id": "WEIGHT-F-0037",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!E122",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!H17",
+    "formula_id": "WEIGHT-F-0038",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!I17",
+    "formula_id": "WEIGHT-F-0039",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J17",
+    "formula_id": "WEIGHT-F-0040",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E18",
+    "formula_id": "WEIGHT-F-0041",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F123",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!F18",
+    "formula_id": "WEIGHT-F-0042",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D123",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!G18",
+    "formula_id": "WEIGHT-F-0043",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!E123",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "WEIGHT!I18",
+    "formula_id": "WEIGHT-F-0044",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J18",
+    "formula_id": "WEIGHT-F-0045",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E19",
+    "formula_id": "WEIGHT-F-0046",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!F19",
+    "formula_id": "WEIGHT-F-0047",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!G19",
+    "formula_id": "WEIGHT-F-0048",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!H19",
+    "formula_id": "WEIGHT-F-0049",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!I19",
+    "formula_id": "WEIGHT-F-0050",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J19",
+    "formula_id": "WEIGHT-F-0051",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!E20",
+    "formula_id": "WEIGHT-F-0052",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!F20",
+    "formula_id": "WEIGHT-F-0053",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!G20",
+    "formula_id": "WEIGHT-F-0054",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!H20",
+    "formula_id": "WEIGHT-F-0055",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!I20",
+    "formula_id": "WEIGHT-F-0056",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J20",
+    "formula_id": "WEIGHT-F-0057",
+    "references": []
+  },
+  {
+    "source": "WEIGHT!J22",
+    "formula_id": "WEIGHT-F-0058",
+    "references": [
+      {
+        "referenced_cell": "WEIGHT!J12:J20",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!B1",
+    "formula_id": "DIAGRAMS-F-0001",
+    "references": [
+      {
+        "referenced_cell": "DATA!C2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!B2",
+    "formula_id": "DIAGRAMS-F-0002",
+    "references": [
+      {
+        "referenced_cell": "DATA!C4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!B3",
+    "formula_id": "DIAGRAMS-F-0003",
+    "references": [
+      {
+        "referenced_cell": "DATA!C5",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!U3",
+    "formula_id": "DIAGRAMS-F-0004",
+    "references": [
+      {
+        "referenced_cell": "DATA!H3",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!H4",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K5",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!B4",
+    "formula_id": "DIAGRAMS-F-0005",
+    "references": [
+      {
+        "referenced_cell": "DATA!C6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!U4",
+    "formula_id": "DIAGRAMS-F-0006",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!$I$4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!D24",
+    "formula_id": "DIAGRAMS-F-0007",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D25",
+    "formula_id": "DIAGRAMS-F-0008",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C26",
+    "formula_id": "DIAGRAMS-F-0009",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N26",
+    "formula_id": "DIAGRAMS-F-0010",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O26",
+    "formula_id": "DIAGRAMS-F-0011",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P26",
+    "formula_id": "DIAGRAMS-F-0012",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R26",
+    "formula_id": "DIAGRAMS-F-0013",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S26",
+    "formula_id": "DIAGRAMS-F-0014",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U26",
+    "formula_id": "DIAGRAMS-F-0015",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V26",
+    "formula_id": "DIAGRAMS-F-0016",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C27",
+    "formula_id": "DIAGRAMS-F-0017",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N27",
+    "formula_id": "DIAGRAMS-F-0018",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O27",
+    "formula_id": "DIAGRAMS-F-0019",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P27",
+    "formula_id": "DIAGRAMS-F-0020",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R27",
+    "formula_id": "DIAGRAMS-F-0021",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S27",
+    "formula_id": "DIAGRAMS-F-0022",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U27",
+    "formula_id": "DIAGRAMS-F-0023",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V27",
+    "formula_id": "DIAGRAMS-F-0024",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C28",
+    "formula_id": "DIAGRAMS-F-0025",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N28",
+    "formula_id": "DIAGRAMS-F-0026",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O28",
+    "formula_id": "DIAGRAMS-F-0027",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P28",
+    "formula_id": "DIAGRAMS-F-0028",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R28",
+    "formula_id": "DIAGRAMS-F-0029",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S28",
+    "formula_id": "DIAGRAMS-F-0030",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U28",
+    "formula_id": "DIAGRAMS-F-0031",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V28",
+    "formula_id": "DIAGRAMS-F-0032",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C29",
+    "formula_id": "DIAGRAMS-F-0033",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N29",
+    "formula_id": "DIAGRAMS-F-0034",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O29",
+    "formula_id": "DIAGRAMS-F-0035",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P29",
+    "formula_id": "DIAGRAMS-F-0036",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R29",
+    "formula_id": "DIAGRAMS-F-0037",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S29",
+    "formula_id": "DIAGRAMS-F-0038",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U29",
+    "formula_id": "DIAGRAMS-F-0039",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V29",
+    "formula_id": "DIAGRAMS-F-0040",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C30",
+    "formula_id": "DIAGRAMS-F-0041",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N30",
+    "formula_id": "DIAGRAMS-F-0042",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O30",
+    "formula_id": "DIAGRAMS-F-0043",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P30",
+    "formula_id": "DIAGRAMS-F-0044",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R30",
+    "formula_id": "DIAGRAMS-F-0045",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S30",
+    "formula_id": "DIAGRAMS-F-0046",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U30",
+    "formula_id": "DIAGRAMS-F-0047",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V30",
+    "formula_id": "DIAGRAMS-F-0048",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C31",
+    "formula_id": "DIAGRAMS-F-0049",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N31",
+    "formula_id": "DIAGRAMS-F-0050",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O31",
+    "formula_id": "DIAGRAMS-F-0051",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P31",
+    "formula_id": "DIAGRAMS-F-0052",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R31",
+    "formula_id": "DIAGRAMS-F-0053",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S31",
+    "formula_id": "DIAGRAMS-F-0054",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U31",
+    "formula_id": "DIAGRAMS-F-0055",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V31",
+    "formula_id": "DIAGRAMS-F-0056",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C32",
+    "formula_id": "DIAGRAMS-F-0057",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N32",
+    "formula_id": "DIAGRAMS-F-0058",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O32",
+    "formula_id": "DIAGRAMS-F-0059",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P32",
+    "formula_id": "DIAGRAMS-F-0060",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R32",
+    "formula_id": "DIAGRAMS-F-0061",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S32",
+    "formula_id": "DIAGRAMS-F-0062",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U32",
+    "formula_id": "DIAGRAMS-F-0063",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V32",
+    "formula_id": "DIAGRAMS-F-0064",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C33",
+    "formula_id": "DIAGRAMS-F-0065",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N33",
+    "formula_id": "DIAGRAMS-F-0066",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O33",
+    "formula_id": "DIAGRAMS-F-0067",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P33",
+    "formula_id": "DIAGRAMS-F-0068",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R33",
+    "formula_id": "DIAGRAMS-F-0069",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S33",
+    "formula_id": "DIAGRAMS-F-0070",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U33",
+    "formula_id": "DIAGRAMS-F-0071",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V33",
+    "formula_id": "DIAGRAMS-F-0072",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C34",
+    "formula_id": "DIAGRAMS-F-0073",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N34",
+    "formula_id": "DIAGRAMS-F-0074",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O34",
+    "formula_id": "DIAGRAMS-F-0075",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P34",
+    "formula_id": "DIAGRAMS-F-0076",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R34",
+    "formula_id": "DIAGRAMS-F-0077",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S34",
+    "formula_id": "DIAGRAMS-F-0078",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U34",
+    "formula_id": "DIAGRAMS-F-0079",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V34",
+    "formula_id": "DIAGRAMS-F-0080",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C35",
+    "formula_id": "DIAGRAMS-F-0081",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N35",
+    "formula_id": "DIAGRAMS-F-0082",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O35",
+    "formula_id": "DIAGRAMS-F-0083",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P35",
+    "formula_id": "DIAGRAMS-F-0084",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R35",
+    "formula_id": "DIAGRAMS-F-0085",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S35",
+    "formula_id": "DIAGRAMS-F-0086",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U35",
+    "formula_id": "DIAGRAMS-F-0087",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V35",
+    "formula_id": "DIAGRAMS-F-0088",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C36",
+    "formula_id": "DIAGRAMS-F-0089",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N36",
+    "formula_id": "DIAGRAMS-F-0090",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O36",
+    "formula_id": "DIAGRAMS-F-0091",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P36",
+    "formula_id": "DIAGRAMS-F-0092",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R36",
+    "formula_id": "DIAGRAMS-F-0093",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S36",
+    "formula_id": "DIAGRAMS-F-0094",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U36",
+    "formula_id": "DIAGRAMS-F-0095",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V36",
+    "formula_id": "DIAGRAMS-F-0096",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C37",
+    "formula_id": "DIAGRAMS-F-0097",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N37",
+    "formula_id": "DIAGRAMS-F-0098",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O37",
+    "formula_id": "DIAGRAMS-F-0099",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P37",
+    "formula_id": "DIAGRAMS-F-0100",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R37",
+    "formula_id": "DIAGRAMS-F-0101",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S37",
+    "formula_id": "DIAGRAMS-F-0102",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U37",
+    "formula_id": "DIAGRAMS-F-0103",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V37",
+    "formula_id": "DIAGRAMS-F-0104",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C38",
+    "formula_id": "DIAGRAMS-F-0105",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N38",
+    "formula_id": "DIAGRAMS-F-0106",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O38",
+    "formula_id": "DIAGRAMS-F-0107",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P38",
+    "formula_id": "DIAGRAMS-F-0108",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R38",
+    "formula_id": "DIAGRAMS-F-0109",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S38",
+    "formula_id": "DIAGRAMS-F-0110",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U38",
+    "formula_id": "DIAGRAMS-F-0111",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V38",
+    "formula_id": "DIAGRAMS-F-0112",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C39",
+    "formula_id": "DIAGRAMS-F-0113",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N39",
+    "formula_id": "DIAGRAMS-F-0114",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O39",
+    "formula_id": "DIAGRAMS-F-0115",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P39",
+    "formula_id": "DIAGRAMS-F-0116",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R39",
+    "formula_id": "DIAGRAMS-F-0117",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S39",
+    "formula_id": "DIAGRAMS-F-0118",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U39",
+    "formula_id": "DIAGRAMS-F-0119",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V39",
+    "formula_id": "DIAGRAMS-F-0120",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C40",
+    "formula_id": "DIAGRAMS-F-0121",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N40",
+    "formula_id": "DIAGRAMS-F-0122",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O40",
+    "formula_id": "DIAGRAMS-F-0123",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P40",
+    "formula_id": "DIAGRAMS-F-0124",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R40",
+    "formula_id": "DIAGRAMS-F-0125",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S40",
+    "formula_id": "DIAGRAMS-F-0126",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U40",
+    "formula_id": "DIAGRAMS-F-0127",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V40",
+    "formula_id": "DIAGRAMS-F-0128",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C41",
+    "formula_id": "DIAGRAMS-F-0129",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N41",
+    "formula_id": "DIAGRAMS-F-0130",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O41",
+    "formula_id": "DIAGRAMS-F-0131",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P41",
+    "formula_id": "DIAGRAMS-F-0132",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R41",
+    "formula_id": "DIAGRAMS-F-0133",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S41",
+    "formula_id": "DIAGRAMS-F-0134",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U41",
+    "formula_id": "DIAGRAMS-F-0135",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V41",
+    "formula_id": "DIAGRAMS-F-0136",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C42",
+    "formula_id": "DIAGRAMS-F-0137",
+    "references": []
+  },
+  {
+    "source": "Diagrams!H42",
+    "formula_id": "DIAGRAMS-F-0138",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N42",
+    "formula_id": "DIAGRAMS-F-0139",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O42",
+    "formula_id": "DIAGRAMS-F-0140",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P42",
+    "formula_id": "DIAGRAMS-F-0141",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R42",
+    "formula_id": "DIAGRAMS-F-0142",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S42",
+    "formula_id": "DIAGRAMS-F-0143",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U42",
+    "formula_id": "DIAGRAMS-F-0144",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V42",
+    "formula_id": "DIAGRAMS-F-0145",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C43",
+    "formula_id": "DIAGRAMS-F-0146",
+    "references": []
+  },
+  {
+    "source": "Diagrams!G43",
+    "formula_id": "DIAGRAMS-F-0147",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N43",
+    "formula_id": "DIAGRAMS-F-0148",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O43",
+    "formula_id": "DIAGRAMS-F-0149",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P43",
+    "formula_id": "DIAGRAMS-F-0150",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R43",
+    "formula_id": "DIAGRAMS-F-0151",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S43",
+    "formula_id": "DIAGRAMS-F-0152",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U43",
+    "formula_id": "DIAGRAMS-F-0153",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V43",
+    "formula_id": "DIAGRAMS-F-0154",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C44",
+    "formula_id": "DIAGRAMS-F-0155",
+    "references": []
+  },
+  {
+    "source": "Diagrams!G44",
+    "formula_id": "DIAGRAMS-F-0156",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N44",
+    "formula_id": "DIAGRAMS-F-0157",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O44",
+    "formula_id": "DIAGRAMS-F-0158",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P44",
+    "formula_id": "DIAGRAMS-F-0159",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R44",
+    "formula_id": "DIAGRAMS-F-0160",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S44",
+    "formula_id": "DIAGRAMS-F-0161",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U44",
+    "formula_id": "DIAGRAMS-F-0162",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V44",
+    "formula_id": "DIAGRAMS-F-0163",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C45",
+    "formula_id": "DIAGRAMS-F-0164",
+    "references": []
+  },
+  {
+    "source": "Diagrams!G45",
+    "formula_id": "DIAGRAMS-F-0165",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N45",
+    "formula_id": "DIAGRAMS-F-0166",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O45",
+    "formula_id": "DIAGRAMS-F-0167",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P45",
+    "formula_id": "DIAGRAMS-F-0168",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R45",
+    "formula_id": "DIAGRAMS-F-0169",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S45",
+    "formula_id": "DIAGRAMS-F-0170",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U45",
+    "formula_id": "DIAGRAMS-F-0171",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V45",
+    "formula_id": "DIAGRAMS-F-0172",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C46",
+    "formula_id": "DIAGRAMS-F-0173",
+    "references": []
+  },
+  {
+    "source": "Diagrams!G46",
+    "formula_id": "DIAGRAMS-F-0174",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N46",
+    "formula_id": "DIAGRAMS-F-0175",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O46",
+    "formula_id": "DIAGRAMS-F-0176",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P46",
+    "formula_id": "DIAGRAMS-F-0177",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R46",
+    "formula_id": "DIAGRAMS-F-0178",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S46",
+    "formula_id": "DIAGRAMS-F-0179",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U46",
+    "formula_id": "DIAGRAMS-F-0180",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V46",
+    "formula_id": "DIAGRAMS-F-0181",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C47",
+    "formula_id": "DIAGRAMS-F-0182",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N47",
+    "formula_id": "DIAGRAMS-F-0183",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O47",
+    "formula_id": "DIAGRAMS-F-0184",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P47",
+    "formula_id": "DIAGRAMS-F-0185",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R47",
+    "formula_id": "DIAGRAMS-F-0186",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S47",
+    "formula_id": "DIAGRAMS-F-0187",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U47",
+    "formula_id": "DIAGRAMS-F-0188",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V47",
+    "formula_id": "DIAGRAMS-F-0189",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C48",
+    "formula_id": "DIAGRAMS-F-0190",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N48",
+    "formula_id": "DIAGRAMS-F-0191",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O48",
+    "formula_id": "DIAGRAMS-F-0192",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P48",
+    "formula_id": "DIAGRAMS-F-0193",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R48",
+    "formula_id": "DIAGRAMS-F-0194",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S48",
+    "formula_id": "DIAGRAMS-F-0195",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U48",
+    "formula_id": "DIAGRAMS-F-0196",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V48",
+    "formula_id": "DIAGRAMS-F-0197",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C49",
+    "formula_id": "DIAGRAMS-F-0198",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N49",
+    "formula_id": "DIAGRAMS-F-0199",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O49",
+    "formula_id": "DIAGRAMS-F-0200",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P49",
+    "formula_id": "DIAGRAMS-F-0201",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R49",
+    "formula_id": "DIAGRAMS-F-0202",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S49",
+    "formula_id": "DIAGRAMS-F-0203",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U49",
+    "formula_id": "DIAGRAMS-F-0204",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V49",
+    "formula_id": "DIAGRAMS-F-0205",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C50",
+    "formula_id": "DIAGRAMS-F-0206",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N50",
+    "formula_id": "DIAGRAMS-F-0207",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O50",
+    "formula_id": "DIAGRAMS-F-0208",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P50",
+    "formula_id": "DIAGRAMS-F-0209",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R50",
+    "formula_id": "DIAGRAMS-F-0210",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S50",
+    "formula_id": "DIAGRAMS-F-0211",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U50",
+    "formula_id": "DIAGRAMS-F-0212",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V50",
+    "formula_id": "DIAGRAMS-F-0213",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C51",
+    "formula_id": "DIAGRAMS-F-0214",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N51",
+    "formula_id": "DIAGRAMS-F-0215",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O51",
+    "formula_id": "DIAGRAMS-F-0216",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P51",
+    "formula_id": "DIAGRAMS-F-0217",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R51",
+    "formula_id": "DIAGRAMS-F-0218",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S51",
+    "formula_id": "DIAGRAMS-F-0219",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U51",
+    "formula_id": "DIAGRAMS-F-0220",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V51",
+    "formula_id": "DIAGRAMS-F-0221",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C52",
+    "formula_id": "DIAGRAMS-F-0222",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N52",
+    "formula_id": "DIAGRAMS-F-0223",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O52",
+    "formula_id": "DIAGRAMS-F-0224",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P52",
+    "formula_id": "DIAGRAMS-F-0225",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R52",
+    "formula_id": "DIAGRAMS-F-0226",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S52",
+    "formula_id": "DIAGRAMS-F-0227",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U52",
+    "formula_id": "DIAGRAMS-F-0228",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V52",
+    "formula_id": "DIAGRAMS-F-0229",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C53",
+    "formula_id": "DIAGRAMS-F-0230",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N53",
+    "formula_id": "DIAGRAMS-F-0231",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O53",
+    "formula_id": "DIAGRAMS-F-0232",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P53",
+    "formula_id": "DIAGRAMS-F-0233",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R53",
+    "formula_id": "DIAGRAMS-F-0234",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S53",
+    "formula_id": "DIAGRAMS-F-0235",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U53",
+    "formula_id": "DIAGRAMS-F-0236",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V53",
+    "formula_id": "DIAGRAMS-F-0237",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C54",
+    "formula_id": "DIAGRAMS-F-0238",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N54",
+    "formula_id": "DIAGRAMS-F-0239",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O54",
+    "formula_id": "DIAGRAMS-F-0240",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P54",
+    "formula_id": "DIAGRAMS-F-0241",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R54",
+    "formula_id": "DIAGRAMS-F-0242",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S54",
+    "formula_id": "DIAGRAMS-F-0243",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U54",
+    "formula_id": "DIAGRAMS-F-0244",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V54",
+    "formula_id": "DIAGRAMS-F-0245",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C55",
+    "formula_id": "DIAGRAMS-F-0246",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N55",
+    "formula_id": "DIAGRAMS-F-0247",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O55",
+    "formula_id": "DIAGRAMS-F-0248",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P55",
+    "formula_id": "DIAGRAMS-F-0249",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R55",
+    "formula_id": "DIAGRAMS-F-0250",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S55",
+    "formula_id": "DIAGRAMS-F-0251",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U55",
+    "formula_id": "DIAGRAMS-F-0252",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V55",
+    "formula_id": "DIAGRAMS-F-0253",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C56",
+    "formula_id": "DIAGRAMS-F-0254",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N56",
+    "formula_id": "DIAGRAMS-F-0255",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O56",
+    "formula_id": "DIAGRAMS-F-0256",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P56",
+    "formula_id": "DIAGRAMS-F-0257",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R56",
+    "formula_id": "DIAGRAMS-F-0258",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S56",
+    "formula_id": "DIAGRAMS-F-0259",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U56",
+    "formula_id": "DIAGRAMS-F-0260",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V56",
+    "formula_id": "DIAGRAMS-F-0261",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C57",
+    "formula_id": "DIAGRAMS-F-0262",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N57",
+    "formula_id": "DIAGRAMS-F-0263",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O57",
+    "formula_id": "DIAGRAMS-F-0264",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P57",
+    "formula_id": "DIAGRAMS-F-0265",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R57",
+    "formula_id": "DIAGRAMS-F-0266",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S57",
+    "formula_id": "DIAGRAMS-F-0267",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U57",
+    "formula_id": "DIAGRAMS-F-0268",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V57",
+    "formula_id": "DIAGRAMS-F-0269",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C58",
+    "formula_id": "DIAGRAMS-F-0270",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N58",
+    "formula_id": "DIAGRAMS-F-0271",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O58",
+    "formula_id": "DIAGRAMS-F-0272",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P58",
+    "formula_id": "DIAGRAMS-F-0273",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R58",
+    "formula_id": "DIAGRAMS-F-0274",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S58",
+    "formula_id": "DIAGRAMS-F-0275",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U58",
+    "formula_id": "DIAGRAMS-F-0276",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V58",
+    "formula_id": "DIAGRAMS-F-0277",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C59",
+    "formula_id": "DIAGRAMS-F-0278",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N59",
+    "formula_id": "DIAGRAMS-F-0279",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O59",
+    "formula_id": "DIAGRAMS-F-0280",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P59",
+    "formula_id": "DIAGRAMS-F-0281",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R59",
+    "formula_id": "DIAGRAMS-F-0282",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S59",
+    "formula_id": "DIAGRAMS-F-0283",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U59",
+    "formula_id": "DIAGRAMS-F-0284",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V59",
+    "formula_id": "DIAGRAMS-F-0285",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C60",
+    "formula_id": "DIAGRAMS-F-0286",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N60",
+    "formula_id": "DIAGRAMS-F-0287",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O60",
+    "formula_id": "DIAGRAMS-F-0288",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P60",
+    "formula_id": "DIAGRAMS-F-0289",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R60",
+    "formula_id": "DIAGRAMS-F-0290",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S60",
+    "formula_id": "DIAGRAMS-F-0291",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U60",
+    "formula_id": "DIAGRAMS-F-0292",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V60",
+    "formula_id": "DIAGRAMS-F-0293",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C61",
+    "formula_id": "DIAGRAMS-F-0294",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N61",
+    "formula_id": "DIAGRAMS-F-0295",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O61",
+    "formula_id": "DIAGRAMS-F-0296",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P61",
+    "formula_id": "DIAGRAMS-F-0297",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R61",
+    "formula_id": "DIAGRAMS-F-0298",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S61",
+    "formula_id": "DIAGRAMS-F-0299",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U61",
+    "formula_id": "DIAGRAMS-F-0300",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V61",
+    "formula_id": "DIAGRAMS-F-0301",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C62",
+    "formula_id": "DIAGRAMS-F-0302",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N62",
+    "formula_id": "DIAGRAMS-F-0303",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O62",
+    "formula_id": "DIAGRAMS-F-0304",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P62",
+    "formula_id": "DIAGRAMS-F-0305",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R62",
+    "formula_id": "DIAGRAMS-F-0306",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S62",
+    "formula_id": "DIAGRAMS-F-0307",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U62",
+    "formula_id": "DIAGRAMS-F-0308",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V62",
+    "formula_id": "DIAGRAMS-F-0309",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C63",
+    "formula_id": "DIAGRAMS-F-0310",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N63",
+    "formula_id": "DIAGRAMS-F-0311",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O63",
+    "formula_id": "DIAGRAMS-F-0312",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P63",
+    "formula_id": "DIAGRAMS-F-0313",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R63",
+    "formula_id": "DIAGRAMS-F-0314",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S63",
+    "formula_id": "DIAGRAMS-F-0315",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U63",
+    "formula_id": "DIAGRAMS-F-0316",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V63",
+    "formula_id": "DIAGRAMS-F-0317",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C64",
+    "formula_id": "DIAGRAMS-F-0318",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N64",
+    "formula_id": "DIAGRAMS-F-0319",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O64",
+    "formula_id": "DIAGRAMS-F-0320",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P64",
+    "formula_id": "DIAGRAMS-F-0321",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R64",
+    "formula_id": "DIAGRAMS-F-0322",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S64",
+    "formula_id": "DIAGRAMS-F-0323",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U64",
+    "formula_id": "DIAGRAMS-F-0324",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V64",
+    "formula_id": "DIAGRAMS-F-0325",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C65",
+    "formula_id": "DIAGRAMS-F-0326",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N65",
+    "formula_id": "DIAGRAMS-F-0327",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O65",
+    "formula_id": "DIAGRAMS-F-0328",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P65",
+    "formula_id": "DIAGRAMS-F-0329",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R65",
+    "formula_id": "DIAGRAMS-F-0330",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S65",
+    "formula_id": "DIAGRAMS-F-0331",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U65",
+    "formula_id": "DIAGRAMS-F-0332",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V65",
+    "formula_id": "DIAGRAMS-F-0333",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C66",
+    "formula_id": "DIAGRAMS-F-0334",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N66",
+    "formula_id": "DIAGRAMS-F-0335",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O66",
+    "formula_id": "DIAGRAMS-F-0336",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P66",
+    "formula_id": "DIAGRAMS-F-0337",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R66",
+    "formula_id": "DIAGRAMS-F-0338",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S66",
+    "formula_id": "DIAGRAMS-F-0339",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U66",
+    "formula_id": "DIAGRAMS-F-0340",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V66",
+    "formula_id": "DIAGRAMS-F-0341",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C67",
+    "formula_id": "DIAGRAMS-F-0342",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N67",
+    "formula_id": "DIAGRAMS-F-0343",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O67",
+    "formula_id": "DIAGRAMS-F-0344",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P67",
+    "formula_id": "DIAGRAMS-F-0345",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R67",
+    "formula_id": "DIAGRAMS-F-0346",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S67",
+    "formula_id": "DIAGRAMS-F-0347",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U67",
+    "formula_id": "DIAGRAMS-F-0348",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V67",
+    "formula_id": "DIAGRAMS-F-0349",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C68",
+    "formula_id": "DIAGRAMS-F-0350",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N68",
+    "formula_id": "DIAGRAMS-F-0351",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O68",
+    "formula_id": "DIAGRAMS-F-0352",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P68",
+    "formula_id": "DIAGRAMS-F-0353",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R68",
+    "formula_id": "DIAGRAMS-F-0354",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S68",
+    "formula_id": "DIAGRAMS-F-0355",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U68",
+    "formula_id": "DIAGRAMS-F-0356",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V68",
+    "formula_id": "DIAGRAMS-F-0357",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C69",
+    "formula_id": "DIAGRAMS-F-0358",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N69",
+    "formula_id": "DIAGRAMS-F-0359",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O69",
+    "formula_id": "DIAGRAMS-F-0360",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P69",
+    "formula_id": "DIAGRAMS-F-0361",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R69",
+    "formula_id": "DIAGRAMS-F-0362",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S69",
+    "formula_id": "DIAGRAMS-F-0363",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U69",
+    "formula_id": "DIAGRAMS-F-0364",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V69",
+    "formula_id": "DIAGRAMS-F-0365",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C70",
+    "formula_id": "DIAGRAMS-F-0366",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N70",
+    "formula_id": "DIAGRAMS-F-0367",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O70",
+    "formula_id": "DIAGRAMS-F-0368",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P70",
+    "formula_id": "DIAGRAMS-F-0369",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R70",
+    "formula_id": "DIAGRAMS-F-0370",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S70",
+    "formula_id": "DIAGRAMS-F-0371",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U70",
+    "formula_id": "DIAGRAMS-F-0372",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V70",
+    "formula_id": "DIAGRAMS-F-0373",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C71",
+    "formula_id": "DIAGRAMS-F-0374",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N71",
+    "formula_id": "DIAGRAMS-F-0375",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O71",
+    "formula_id": "DIAGRAMS-F-0376",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P71",
+    "formula_id": "DIAGRAMS-F-0377",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R71",
+    "formula_id": "DIAGRAMS-F-0378",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S71",
+    "formula_id": "DIAGRAMS-F-0379",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U71",
+    "formula_id": "DIAGRAMS-F-0380",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V71",
+    "formula_id": "DIAGRAMS-F-0381",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C72",
+    "formula_id": "DIAGRAMS-F-0382",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N72",
+    "formula_id": "DIAGRAMS-F-0383",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O72",
+    "formula_id": "DIAGRAMS-F-0384",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P72",
+    "formula_id": "DIAGRAMS-F-0385",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R72",
+    "formula_id": "DIAGRAMS-F-0386",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S72",
+    "formula_id": "DIAGRAMS-F-0387",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U72",
+    "formula_id": "DIAGRAMS-F-0388",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V72",
+    "formula_id": "DIAGRAMS-F-0389",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C73",
+    "formula_id": "DIAGRAMS-F-0390",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N73",
+    "formula_id": "DIAGRAMS-F-0391",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O73",
+    "formula_id": "DIAGRAMS-F-0392",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P73",
+    "formula_id": "DIAGRAMS-F-0393",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R73",
+    "formula_id": "DIAGRAMS-F-0394",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S73",
+    "formula_id": "DIAGRAMS-F-0395",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U73",
+    "formula_id": "DIAGRAMS-F-0396",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V73",
+    "formula_id": "DIAGRAMS-F-0397",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C74",
+    "formula_id": "DIAGRAMS-F-0398",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N74",
+    "formula_id": "DIAGRAMS-F-0399",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O74",
+    "formula_id": "DIAGRAMS-F-0400",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P74",
+    "formula_id": "DIAGRAMS-F-0401",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R74",
+    "formula_id": "DIAGRAMS-F-0402",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S74",
+    "formula_id": "DIAGRAMS-F-0403",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U74",
+    "formula_id": "DIAGRAMS-F-0404",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V74",
+    "formula_id": "DIAGRAMS-F-0405",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C75",
+    "formula_id": "DIAGRAMS-F-0406",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N75",
+    "formula_id": "DIAGRAMS-F-0407",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O75",
+    "formula_id": "DIAGRAMS-F-0408",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P75",
+    "formula_id": "DIAGRAMS-F-0409",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R75",
+    "formula_id": "DIAGRAMS-F-0410",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S75",
+    "formula_id": "DIAGRAMS-F-0411",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U75",
+    "formula_id": "DIAGRAMS-F-0412",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V75",
+    "formula_id": "DIAGRAMS-F-0413",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C76",
+    "formula_id": "DIAGRAMS-F-0414",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N76",
+    "formula_id": "DIAGRAMS-F-0415",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O76",
+    "formula_id": "DIAGRAMS-F-0416",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P76",
+    "formula_id": "DIAGRAMS-F-0417",
+    "references": []
+  },
+  {
+    "source": "Diagrams!R76",
+    "formula_id": "DIAGRAMS-F-0418",
+    "references": []
+  },
+  {
+    "source": "Diagrams!S76",
+    "formula_id": "DIAGRAMS-F-0419",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U76",
+    "formula_id": "DIAGRAMS-F-0420",
+    "references": []
+  },
+  {
+    "source": "Diagrams!V76",
+    "formula_id": "DIAGRAMS-F-0421",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O77",
+    "formula_id": "DIAGRAMS-F-0422",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!O26:O76",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!P77",
+    "formula_id": "DIAGRAMS-F-0423",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!P26:P76",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!S77",
+    "formula_id": "DIAGRAMS-F-0424",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!S26:S76",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!V77",
+    "formula_id": "DIAGRAMS-F-0425",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!V26:V76",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!B79",
+    "formula_id": "DIAGRAMS-F-0426",
+    "references": []
+  },
+  {
+    "source": "Diagrams!B80",
+    "formula_id": "DIAGRAMS-F-0427",
+    "references": []
+  },
+  {
+    "source": "Diagrams!B81",
+    "formula_id": "DIAGRAMS-F-0428",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U81",
+    "formula_id": "DIAGRAMS-F-0429",
+    "references": []
+  },
+  {
+    "source": "Diagrams!B82",
+    "formula_id": "DIAGRAMS-F-0430",
+    "references": []
+  },
+  {
+    "source": "Diagrams!U82",
+    "formula_id": "DIAGRAMS-F-0431",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!$I$4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!E86",
+    "formula_id": "DIAGRAMS-F-0432",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M28",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M28",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!E87",
+    "formula_id": "DIAGRAMS-F-0433",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H26",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H26",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!F87",
+    "formula_id": "DIAGRAMS-F-0434",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!F14",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!G14",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!F14",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!G14",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M23",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!G87",
+    "formula_id": "DIAGRAMS-F-0435",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E88",
+    "formula_id": "DIAGRAMS-F-0436",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M26",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H29",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M26",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H29",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!G88",
+    "formula_id": "DIAGRAMS-F-0437",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E89",
+    "formula_id": "DIAGRAMS-F-0438",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M27",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H30",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M27",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H30",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!G89",
+    "formula_id": "DIAGRAMS-F-0439",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E90",
+    "formula_id": "DIAGRAMS-F-0440",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M24",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H27",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M24",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H27",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!G90",
+    "formula_id": "DIAGRAMS-F-0441",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E91",
+    "formula_id": "DIAGRAMS-F-0442",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M25",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H28",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M25",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H28",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!G91",
+    "formula_id": "DIAGRAMS-F-0443",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E92",
+    "formula_id": "DIAGRAMS-F-0444",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!M28",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H31",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M28",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!M28",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "STABILITY!H31",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!G92",
+    "formula_id": "DIAGRAMS-F-0445",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E94",
+    "formula_id": "DIAGRAMS-F-0446",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E95",
+    "formula_id": "DIAGRAMS-F-0447",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D96",
+    "formula_id": "DIAGRAMS-F-0448",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D97",
+    "formula_id": "DIAGRAMS-F-0449",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N97",
+    "formula_id": "DIAGRAMS-F-0450",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O97",
+    "formula_id": "DIAGRAMS-F-0451",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P97",
+    "formula_id": "DIAGRAMS-F-0452",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D98",
+    "formula_id": "DIAGRAMS-F-0453",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N98",
+    "formula_id": "DIAGRAMS-F-0454",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O98",
+    "formula_id": "DIAGRAMS-F-0455",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P98",
+    "formula_id": "DIAGRAMS-F-0456",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D99",
+    "formula_id": "DIAGRAMS-F-0457",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N99",
+    "formula_id": "DIAGRAMS-F-0458",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O99",
+    "formula_id": "DIAGRAMS-F-0459",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P99",
+    "formula_id": "DIAGRAMS-F-0460",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D100",
+    "formula_id": "DIAGRAMS-F-0461",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N100",
+    "formula_id": "DIAGRAMS-F-0462",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O100",
+    "formula_id": "DIAGRAMS-F-0463",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P100",
+    "formula_id": "DIAGRAMS-F-0464",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D101",
+    "formula_id": "DIAGRAMS-F-0465",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N101",
+    "formula_id": "DIAGRAMS-F-0466",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O101",
+    "formula_id": "DIAGRAMS-F-0467",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P101",
+    "formula_id": "DIAGRAMS-F-0468",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D102",
+    "formula_id": "DIAGRAMS-F-0469",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N102",
+    "formula_id": "DIAGRAMS-F-0470",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O102",
+    "formula_id": "DIAGRAMS-F-0471",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P102",
+    "formula_id": "DIAGRAMS-F-0472",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D103",
+    "formula_id": "DIAGRAMS-F-0473",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N103",
+    "formula_id": "DIAGRAMS-F-0474",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O103",
+    "formula_id": "DIAGRAMS-F-0475",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P103",
+    "formula_id": "DIAGRAMS-F-0476",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D104",
+    "formula_id": "DIAGRAMS-F-0477",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N104",
+    "formula_id": "DIAGRAMS-F-0478",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O104",
+    "formula_id": "DIAGRAMS-F-0479",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P104",
+    "formula_id": "DIAGRAMS-F-0480",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D105",
+    "formula_id": "DIAGRAMS-F-0481",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N105",
+    "formula_id": "DIAGRAMS-F-0482",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O105",
+    "formula_id": "DIAGRAMS-F-0483",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P105",
+    "formula_id": "DIAGRAMS-F-0484",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D106",
+    "formula_id": "DIAGRAMS-F-0485",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N106",
+    "formula_id": "DIAGRAMS-F-0486",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O106",
+    "formula_id": "DIAGRAMS-F-0487",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P106",
+    "formula_id": "DIAGRAMS-F-0488",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D107",
+    "formula_id": "DIAGRAMS-F-0489",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N107",
+    "formula_id": "DIAGRAMS-F-0490",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O107",
+    "formula_id": "DIAGRAMS-F-0491",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P107",
+    "formula_id": "DIAGRAMS-F-0492",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D108",
+    "formula_id": "DIAGRAMS-F-0493",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N108",
+    "formula_id": "DIAGRAMS-F-0494",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O108",
+    "formula_id": "DIAGRAMS-F-0495",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P108",
+    "formula_id": "DIAGRAMS-F-0496",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D109",
+    "formula_id": "DIAGRAMS-F-0497",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N109",
+    "formula_id": "DIAGRAMS-F-0498",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O109",
+    "formula_id": "DIAGRAMS-F-0499",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P109",
+    "formula_id": "DIAGRAMS-F-0500",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D110",
+    "formula_id": "DIAGRAMS-F-0501",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N110",
+    "formula_id": "DIAGRAMS-F-0502",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O110",
+    "formula_id": "DIAGRAMS-F-0503",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P110",
+    "formula_id": "DIAGRAMS-F-0504",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D111",
+    "formula_id": "DIAGRAMS-F-0505",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N111",
+    "formula_id": "DIAGRAMS-F-0506",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O111",
+    "formula_id": "DIAGRAMS-F-0507",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P111",
+    "formula_id": "DIAGRAMS-F-0508",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D112",
+    "formula_id": "DIAGRAMS-F-0509",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N112",
+    "formula_id": "DIAGRAMS-F-0510",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O112",
+    "formula_id": "DIAGRAMS-F-0511",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P112",
+    "formula_id": "DIAGRAMS-F-0512",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D113",
+    "formula_id": "DIAGRAMS-F-0513",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N113",
+    "formula_id": "DIAGRAMS-F-0514",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O113",
+    "formula_id": "DIAGRAMS-F-0515",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P113",
+    "formula_id": "DIAGRAMS-F-0516",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D114",
+    "formula_id": "DIAGRAMS-F-0517",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N114",
+    "formula_id": "DIAGRAMS-F-0518",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O114",
+    "formula_id": "DIAGRAMS-F-0519",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P114",
+    "formula_id": "DIAGRAMS-F-0520",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D115",
+    "formula_id": "DIAGRAMS-F-0521",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N115",
+    "formula_id": "DIAGRAMS-F-0522",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O115",
+    "formula_id": "DIAGRAMS-F-0523",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P115",
+    "formula_id": "DIAGRAMS-F-0524",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D116",
+    "formula_id": "DIAGRAMS-F-0525",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N116",
+    "formula_id": "DIAGRAMS-F-0526",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O116",
+    "formula_id": "DIAGRAMS-F-0527",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P116",
+    "formula_id": "DIAGRAMS-F-0528",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D117",
+    "formula_id": "DIAGRAMS-F-0529",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N117",
+    "formula_id": "DIAGRAMS-F-0530",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O117",
+    "formula_id": "DIAGRAMS-F-0531",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P117",
+    "formula_id": "DIAGRAMS-F-0532",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D118",
+    "formula_id": "DIAGRAMS-F-0533",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N118",
+    "formula_id": "DIAGRAMS-F-0534",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O118",
+    "formula_id": "DIAGRAMS-F-0535",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P118",
+    "formula_id": "DIAGRAMS-F-0536",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D119",
+    "formula_id": "DIAGRAMS-F-0537",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N119",
+    "formula_id": "DIAGRAMS-F-0538",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O119",
+    "formula_id": "DIAGRAMS-F-0539",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P119",
+    "formula_id": "DIAGRAMS-F-0540",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D120",
+    "formula_id": "DIAGRAMS-F-0541",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N120",
+    "formula_id": "DIAGRAMS-F-0542",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O120",
+    "formula_id": "DIAGRAMS-F-0543",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P120",
+    "formula_id": "DIAGRAMS-F-0544",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D121",
+    "formula_id": "DIAGRAMS-F-0545",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N121",
+    "formula_id": "DIAGRAMS-F-0546",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O121",
+    "formula_id": "DIAGRAMS-F-0547",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P121",
+    "formula_id": "DIAGRAMS-F-0548",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D122",
+    "formula_id": "DIAGRAMS-F-0549",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N122",
+    "formula_id": "DIAGRAMS-F-0550",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O122",
+    "formula_id": "DIAGRAMS-F-0551",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P122",
+    "formula_id": "DIAGRAMS-F-0552",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D123",
+    "formula_id": "DIAGRAMS-F-0553",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N123",
+    "formula_id": "DIAGRAMS-F-0554",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O123",
+    "formula_id": "DIAGRAMS-F-0555",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P123",
+    "formula_id": "DIAGRAMS-F-0556",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D124",
+    "formula_id": "DIAGRAMS-F-0557",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N124",
+    "formula_id": "DIAGRAMS-F-0558",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O124",
+    "formula_id": "DIAGRAMS-F-0559",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P124",
+    "formula_id": "DIAGRAMS-F-0560",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D125",
+    "formula_id": "DIAGRAMS-F-0561",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N125",
+    "formula_id": "DIAGRAMS-F-0562",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O125",
+    "formula_id": "DIAGRAMS-F-0563",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P125",
+    "formula_id": "DIAGRAMS-F-0564",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D126",
+    "formula_id": "DIAGRAMS-F-0565",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N126",
+    "formula_id": "DIAGRAMS-F-0566",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O126",
+    "formula_id": "DIAGRAMS-F-0567",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P126",
+    "formula_id": "DIAGRAMS-F-0568",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D127",
+    "formula_id": "DIAGRAMS-F-0569",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N127",
+    "formula_id": "DIAGRAMS-F-0570",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O127",
+    "formula_id": "DIAGRAMS-F-0571",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P127",
+    "formula_id": "DIAGRAMS-F-0572",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D128",
+    "formula_id": "DIAGRAMS-F-0573",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N128",
+    "formula_id": "DIAGRAMS-F-0574",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O128",
+    "formula_id": "DIAGRAMS-F-0575",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P128",
+    "formula_id": "DIAGRAMS-F-0576",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D129",
+    "formula_id": "DIAGRAMS-F-0577",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N129",
+    "formula_id": "DIAGRAMS-F-0578",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O129",
+    "formula_id": "DIAGRAMS-F-0579",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P129",
+    "formula_id": "DIAGRAMS-F-0580",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D130",
+    "formula_id": "DIAGRAMS-F-0581",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N130",
+    "formula_id": "DIAGRAMS-F-0582",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O130",
+    "formula_id": "DIAGRAMS-F-0583",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P130",
+    "formula_id": "DIAGRAMS-F-0584",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D131",
+    "formula_id": "DIAGRAMS-F-0585",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N131",
+    "formula_id": "DIAGRAMS-F-0586",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O131",
+    "formula_id": "DIAGRAMS-F-0587",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P131",
+    "formula_id": "DIAGRAMS-F-0588",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D132",
+    "formula_id": "DIAGRAMS-F-0589",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N132",
+    "formula_id": "DIAGRAMS-F-0590",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O132",
+    "formula_id": "DIAGRAMS-F-0591",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P132",
+    "formula_id": "DIAGRAMS-F-0592",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D133",
+    "formula_id": "DIAGRAMS-F-0593",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N133",
+    "formula_id": "DIAGRAMS-F-0594",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O133",
+    "formula_id": "DIAGRAMS-F-0595",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P133",
+    "formula_id": "DIAGRAMS-F-0596",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D134",
+    "formula_id": "DIAGRAMS-F-0597",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N134",
+    "formula_id": "DIAGRAMS-F-0598",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O134",
+    "formula_id": "DIAGRAMS-F-0599",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P134",
+    "formula_id": "DIAGRAMS-F-0600",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D135",
+    "formula_id": "DIAGRAMS-F-0601",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N135",
+    "formula_id": "DIAGRAMS-F-0602",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O135",
+    "formula_id": "DIAGRAMS-F-0603",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P135",
+    "formula_id": "DIAGRAMS-F-0604",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D136",
+    "formula_id": "DIAGRAMS-F-0605",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N136",
+    "formula_id": "DIAGRAMS-F-0606",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O136",
+    "formula_id": "DIAGRAMS-F-0607",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P136",
+    "formula_id": "DIAGRAMS-F-0608",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D137",
+    "formula_id": "DIAGRAMS-F-0609",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N137",
+    "formula_id": "DIAGRAMS-F-0610",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O137",
+    "formula_id": "DIAGRAMS-F-0611",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P137",
+    "formula_id": "DIAGRAMS-F-0612",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D138",
+    "formula_id": "DIAGRAMS-F-0613",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N138",
+    "formula_id": "DIAGRAMS-F-0614",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O138",
+    "formula_id": "DIAGRAMS-F-0615",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P138",
+    "formula_id": "DIAGRAMS-F-0616",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D139",
+    "formula_id": "DIAGRAMS-F-0617",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N139",
+    "formula_id": "DIAGRAMS-F-0618",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O139",
+    "formula_id": "DIAGRAMS-F-0619",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P139",
+    "formula_id": "DIAGRAMS-F-0620",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D140",
+    "formula_id": "DIAGRAMS-F-0621",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N140",
+    "formula_id": "DIAGRAMS-F-0622",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O140",
+    "formula_id": "DIAGRAMS-F-0623",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P140",
+    "formula_id": "DIAGRAMS-F-0624",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D141",
+    "formula_id": "DIAGRAMS-F-0625",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N141",
+    "formula_id": "DIAGRAMS-F-0626",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O141",
+    "formula_id": "DIAGRAMS-F-0627",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P141",
+    "formula_id": "DIAGRAMS-F-0628",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D142",
+    "formula_id": "DIAGRAMS-F-0629",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N142",
+    "formula_id": "DIAGRAMS-F-0630",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O142",
+    "formula_id": "DIAGRAMS-F-0631",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P142",
+    "formula_id": "DIAGRAMS-F-0632",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D143",
+    "formula_id": "DIAGRAMS-F-0633",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N143",
+    "formula_id": "DIAGRAMS-F-0634",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O143",
+    "formula_id": "DIAGRAMS-F-0635",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P143",
+    "formula_id": "DIAGRAMS-F-0636",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D144",
+    "formula_id": "DIAGRAMS-F-0637",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N144",
+    "formula_id": "DIAGRAMS-F-0638",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O144",
+    "formula_id": "DIAGRAMS-F-0639",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P144",
+    "formula_id": "DIAGRAMS-F-0640",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D145",
+    "formula_id": "DIAGRAMS-F-0641",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N145",
+    "formula_id": "DIAGRAMS-F-0642",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O145",
+    "formula_id": "DIAGRAMS-F-0643",
+    "references": []
+  },
+  {
+    "source": "Diagrams!P145",
+    "formula_id": "DIAGRAMS-F-0644",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D146",
+    "formula_id": "DIAGRAMS-F-0645",
+    "references": []
+  },
+  {
+    "source": "Diagrams!N146",
+    "formula_id": "DIAGRAMS-F-0646",
+    "references": []
+  },
+  {
+    "source": "Diagrams!O147",
+    "formula_id": "DIAGRAMS-F-0647",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!O97:O146",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!P147",
+    "formula_id": "DIAGRAMS-F-0648",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!P97:P146",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!D153",
+    "formula_id": "DIAGRAMS-F-0649",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C154",
+    "formula_id": "DIAGRAMS-F-0650",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D154",
+    "formula_id": "DIAGRAMS-F-0651",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C155",
+    "formula_id": "DIAGRAMS-F-0652",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D155",
+    "formula_id": "DIAGRAMS-F-0653",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C156",
+    "formula_id": "DIAGRAMS-F-0654",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D156",
+    "formula_id": "DIAGRAMS-F-0655",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C157",
+    "formula_id": "DIAGRAMS-F-0656",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D157",
+    "formula_id": "DIAGRAMS-F-0657",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C158",
+    "formula_id": "DIAGRAMS-F-0658",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D158",
+    "formula_id": "DIAGRAMS-F-0659",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C159",
+    "formula_id": "DIAGRAMS-F-0660",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D159",
+    "formula_id": "DIAGRAMS-F-0661",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C160",
+    "formula_id": "DIAGRAMS-F-0662",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D160",
+    "formula_id": "DIAGRAMS-F-0663",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C161",
+    "formula_id": "DIAGRAMS-F-0664",
+    "references": []
+  },
+  {
+    "source": "Diagrams!D161",
+    "formula_id": "DIAGRAMS-F-0665",
+    "references": []
+  },
+  {
+    "source": "Diagrams!C162",
+    "formula_id": "DIAGRAMS-F-0666",
+    "references": []
+  },
+  {
+    "source": "Diagrams!E163",
+    "formula_id": "DIAGRAMS-F-0667",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!D152:D163",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Diagrams!F163",
+    "formula_id": "DIAGRAMS-F-0668",
+    "references": [
+      {
+        "referenced_cell": "Diagrams!C152:C163",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C2",
+    "formula_id": "CRACKWIDTH-F-0001",
+    "references": [
+      {
+        "referenced_cell": "DATA!C2",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C3",
+    "formula_id": "CRACKWIDTH-F-0002",
+    "references": [
+      {
+        "referenced_cell": "DATA!C4",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C4",
+    "formula_id": "CRACKWIDTH-F-0003",
+    "references": [
+      {
+        "referenced_cell": "DATA!C5",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!K4",
+    "formula_id": "CRACKWIDTH-F-0004",
+    "references": [
+      {
+        "referenced_cell": "DATA!H3",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!H4",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K5",
+        "contains_formula": false
+      },
+      {
+        "referenced_cell": "DATA!K6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C5",
+    "formula_id": "CRACKWIDTH-F-0005",
+    "references": [
+      {
+        "referenced_cell": "DATA!C6",
+        "contains_formula": false
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!K5",
+    "formula_id": "CRACKWIDTH-F-0006",
+    "references": [
+      {
+        "referenced_cell": "DATA!I4",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C8",
+    "formula_id": "CRACKWIDTH-F-0007",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F8",
+    "formula_id": "CRACKWIDTH-F-0008",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!H8",
+    "formula_id": "CRACKWIDTH-F-0009",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F33",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!E44",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!J8",
+    "formula_id": "CRACKWIDTH-F-0010",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!L8",
+    "formula_id": "CRACKWIDTH-F-0011",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C9",
+    "formula_id": "CRACKWIDTH-F-0012",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F9",
+    "formula_id": "CRACKWIDTH-F-0013",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!H9",
+    "formula_id": "CRACKWIDTH-F-0014",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!F32",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!G44",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!J9",
+    "formula_id": "CRACKWIDTH-F-0015",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!L9",
+    "formula_id": "CRACKWIDTH-F-0016",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C10",
+    "formula_id": "CRACKWIDTH-F-0017",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F10",
+    "formula_id": "CRACKWIDTH-F-0018",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!H10",
+    "formula_id": "CRACKWIDTH-F-0019",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D74",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!G84",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!J10",
+    "formula_id": "CRACKWIDTH-F-0020",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!L10",
+    "formula_id": "CRACKWIDTH-F-0021",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C11",
+    "formula_id": "CRACKWIDTH-F-0022",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F11",
+    "formula_id": "CRACKWIDTH-F-0023",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!H11",
+    "formula_id": "CRACKWIDTH-F-0024",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D97",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "DESIGN!G107",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!J11",
+    "formula_id": "CRACKWIDTH-F-0025",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!L11",
+    "formula_id": "CRACKWIDTH-F-0026",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C12",
+    "formula_id": "CRACKWIDTH-F-0027",
+    "references": [
+      {
+        "referenced_cell": "STABILITY!E32",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "Crackwidth!C11",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "Crackwidth!C10",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C13",
+    "formula_id": "CRACKWIDTH-F-0028",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C14",
+    "formula_id": "CRACKWIDTH-F-0029",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C15",
+    "formula_id": "CRACKWIDTH-F-0030",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C16",
+    "formula_id": "CRACKWIDTH-F-0031",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C17",
+    "formula_id": "CRACKWIDTH-F-0032",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C19",
+    "formula_id": "CRACKWIDTH-F-0033",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F19",
+    "formula_id": "CRACKWIDTH-F-0034",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C20",
+    "formula_id": "CRACKWIDTH-F-0035",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F20",
+    "formula_id": "CRACKWIDTH-F-0036",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C21",
+    "formula_id": "CRACKWIDTH-F-0037",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F21",
+    "formula_id": "CRACKWIDTH-F-0038",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C22",
+    "formula_id": "CRACKWIDTH-F-0039",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F22",
+    "formula_id": "CRACKWIDTH-F-0040",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C23",
+    "formula_id": "CRACKWIDTH-F-0041",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D74",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "Crackwidth!C22",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "Crackwidth!C21",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!F23",
+    "formula_id": "CRACKWIDTH-F-0042",
+    "references": [
+      {
+        "referenced_cell": "DESIGN!D97",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "Crackwidth!F22",
+        "contains_formula": true
+      },
+      {
+        "referenced_cell": "Crackwidth!F21",
+        "contains_formula": true
+      }
+    ]
+  },
+  {
+    "source": "Crackwidth!C24",
+    "formula_id": "CRACKWIDTH-F-0043",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F24",
+    "formula_id": "CRACKWIDTH-F-0044",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C25",
+    "formula_id": "CRACKWIDTH-F-0045",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F25",
+    "formula_id": "CRACKWIDTH-F-0046",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C26",
+    "formula_id": "CRACKWIDTH-F-0047",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F26",
+    "formula_id": "CRACKWIDTH-F-0048",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C27",
+    "formula_id": "CRACKWIDTH-F-0049",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F27",
+    "formula_id": "CRACKWIDTH-F-0050",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!C28",
+    "formula_id": "CRACKWIDTH-F-0051",
+    "references": []
+  },
+  {
+    "source": "Crackwidth!F28",
+    "formula_id": "CRACKWIDTH-F-0052",
+    "references": []
+  },
+  {
+    "source": "Notes!B17",
+    "formula_id": "NOTES-F-0001",
+    "references": []
+  }
+]

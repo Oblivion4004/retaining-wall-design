@@ -1,0 +1,890 @@
+[
+  {
+    "name": "Acr",
+    "scope": "Workbook",
+    "reference": "Crackwidth!$C$15",
+    "resolved_sheet": "Crackwidth",
+    "resolved_range": "$C$15",
+    "status": "VALID"
+  },
+  {
+    "name": "ACRBB",
+    "scope": "Workbook",
+    "reference": "Crackwidth!$C$26",
+    "resolved_sheet": "Crackwidth",
+    "resolved_range": "$C$26",
+    "status": "VALID"
+  },
+  {
+    "name": "AS",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$40",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$40",
+    "status": "VALID"
+  },
+  {
+    "name": "ASBB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$79",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$79",
+    "status": "VALID"
+  },
+  {
+    "name": "ASBT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$102",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$102",
+    "status": "VALID"
+  },
+  {
+    "name": "ASS",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$40",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$40",
+    "status": "VALID"
+  },
+  {
+    "name": "B",
+    "scope": "Workbook",
+    "reference": "DATA!$E$24",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$E$24",
+    "status": "VALID"
+  },
+  {
+    "name": "BI",
+    "scope": "Workbook",
+    "reference": "DATA!$M$48",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$M$48",
+    "status": "VALID"
+  },
+  {
+    "name": "BN",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "BP",
+    "scope": "Workbook",
+    "reference": "STABILITY!$G$53",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$G$53",
+    "status": "VALID"
+  },
+  {
+    "name": "BPE",
+    "scope": "Workbook",
+    "reference": "Diagrams!$H$44",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$H$44",
+    "status": "VALID"
+  },
+  {
+    "name": "BPI",
+    "scope": "Workbook",
+    "reference": "Diagrams!$H$45",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$H$45",
+    "status": "VALID"
+  },
+  {
+    "name": "BPO",
+    "scope": "Workbook",
+    "reference": "Diagrams!$H$43",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$H$43",
+    "status": "VALID"
+  },
+  {
+    "name": "BPZ",
+    "scope": "Workbook",
+    "reference": "Diagrams!$H$46",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$H$46",
+    "status": "VALID"
+  },
+  {
+    "name": "CO",
+    "scope": "Workbook",
+    "reference": "DATA!$F$31",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$31",
+    "status": "VALID"
+  },
+  {
+    "name": "COH",
+    "scope": "Workbook",
+    "reference": "DATA!$F$37",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$37",
+    "status": "VALID"
+  },
+  {
+    "name": "COHB",
+    "scope": "Workbook",
+    "reference": "DATA!$F$41",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$41",
+    "status": "VALID"
+  },
+  {
+    "name": "d",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$41",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$41",
+    "status": "VALID"
+  },
+  {
+    "name": "DBB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$81",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$81",
+    "status": "VALID"
+  },
+  {
+    "name": "DBT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$104",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$104",
+    "status": "VALID"
+  },
+  {
+    "name": "dd",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$41",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$41",
+    "status": "VALID"
+  },
+  {
+    "name": "DIA",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$38",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$38",
+    "status": "VALID"
+  },
+  {
+    "name": "_DIA2",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$38",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$38",
+    "status": "VALID"
+  },
+  {
+    "name": "DIABB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$77",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$77",
+    "status": "VALID"
+  },
+  {
+    "name": "DIABT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$100",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$100",
+    "status": "VALID"
+  },
+  {
+    "name": "ECCY",
+    "scope": "Workbook",
+    "reference": "STABILITY!$G$52",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$G$52",
+    "status": "VALID"
+  },
+  {
+    "name": "FCU",
+    "scope": "Workbook",
+    "reference": "DATA!$C$29",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$C$29",
+    "status": "VALID"
+  },
+  {
+    "name": "FM",
+    "scope": "Workbook",
+    "reference": "STABILITY!#REF!",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "FOSM",
+    "scope": "Workbook",
+    "reference": "STABILITY!#REF!",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "FOSS",
+    "scope": "Workbook",
+    "reference": "STABILITY!$J$55",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$J$55",
+    "status": "VALID"
+  },
+  {
+    "name": "FS",
+    "scope": "Workbook",
+    "reference": "STABILITY!$I$59",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$I$59",
+    "status": "VALID"
+  },
+  {
+    "name": "FY",
+    "scope": "Workbook",
+    "reference": "DATA!$C$30",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$C$30",
+    "status": "VALID"
+  },
+  {
+    "name": "GBP",
+    "scope": "Workbook",
+    "reference": "DATA!$F$43",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$43",
+    "status": "VALID"
+  },
+  {
+    "name": "GC",
+    "scope": "Workbook",
+    "reference": "DATA!$F$29",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$29",
+    "status": "VALID"
+  },
+  {
+    "name": "GS",
+    "scope": "Workbook",
+    "reference": "DATA!$F$30",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$30",
+    "status": "VALID"
+  },
+  {
+    "name": "H",
+    "scope": "Workbook",
+    "reference": "DATA!$C$24",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$C$24",
+    "status": "VALID"
+  },
+  {
+    "name": "HE",
+    "scope": "Workbook",
+    "reference": "DATA!$C$26",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$C$26",
+    "status": "VALID"
+  },
+  {
+    "name": "HN",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "HP",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "Hw",
+    "scope": "Workbook",
+    "reference": "DATA!$C$25",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$C$25",
+    "status": "VALID"
+  },
+  {
+    "name": "Ka",
+    "scope": "Workbook",
+    "reference": "DATA!$F$53",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$53",
+    "status": "VALID"
+  },
+  {
+    "name": "Kac",
+    "scope": "Workbook",
+    "reference": "DATA!$F$54",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$54",
+    "status": "VALID"
+  },
+  {
+    "name": "Kp",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "Kpc",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "L",
+    "scope": "Workbook",
+    "reference": "STABILITY!$N$18",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$N$18",
+    "status": "VALID"
+  },
+  {
+    "name": "LFS",
+    "scope": "Workbook",
+    "reference": "STABILITY!$K$36",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$K$36",
+    "status": "VALID"
+  },
+  {
+    "name": "LFW",
+    "scope": "Workbook",
+    "reference": "STABILITY!$K$35",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$K$35",
+    "status": "VALID"
+  },
+  {
+    "name": "LGK",
+    "scope": "Workbook",
+    "reference": "DATA!$F$48",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$48",
+    "status": "VALID"
+  },
+  {
+    "name": "LL",
+    "scope": "Workbook",
+    "reference": "DATA!$F$60",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$60",
+    "status": "VALID"
+  },
+  {
+    "name": "LQK",
+    "scope": "Workbook",
+    "reference": "DATA!$F$47",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$47",
+    "status": "VALID"
+  },
+  {
+    "name": "M",
+    "scope": "Workbook",
+    "reference": "STABILITY!$G$50",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$G$50",
+    "status": "VALID"
+  },
+  {
+    "name": "MO",
+    "scope": "Workbook",
+    "reference": "STABILITY!$E$32",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$E$32",
+    "status": "VALID"
+  },
+  {
+    "name": "Mr",
+    "scope": "Workbook",
+    "reference": "STABILITY!#REF!",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "MS",
+    "scope": "Workbook",
+    "reference": "Crackwidth!$F$8",
+    "resolved_sheet": "Crackwidth",
+    "resolved_range": "$F$8",
+    "status": "VALID"
+  },
+  {
+    "name": "MSBB",
+    "scope": "Workbook",
+    "reference": "Crackwidth!$F$10",
+    "resolved_sheet": "Crackwidth",
+    "resolved_range": "$F$10",
+    "status": "VALID"
+  },
+  {
+    "name": "MSBT",
+    "scope": "Workbook",
+    "reference": "Crackwidth!$F$11",
+    "resolved_sheet": "Crackwidth",
+    "resolved_range": "$F$11",
+    "status": "VALID"
+  },
+  {
+    "name": "MSS",
+    "scope": "Workbook",
+    "reference": "Crackwidth!$F$9",
+    "resolved_sheet": "Crackwidth",
+    "resolved_range": "$F$9",
+    "status": "VALID"
+  },
+  {
+    "name": "_MTE1",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$87",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$87",
+    "status": "VALID"
+  },
+  {
+    "name": "_MTE2",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$86",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$86",
+    "status": "VALID"
+  },
+  {
+    "name": "MTLG",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$88",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$88",
+    "status": "VALID"
+  },
+  {
+    "name": "MTLQ",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$89",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$89",
+    "status": "VALID"
+  },
+  {
+    "name": "MTSG",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$90",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$90",
+    "status": "VALID"
+  },
+  {
+    "name": "MTSQ",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$91",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$91",
+    "status": "VALID"
+  },
+  {
+    "name": "MTW",
+    "scope": "Workbook",
+    "reference": "Diagrams!$E$92",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$E$92",
+    "status": "VALID"
+  },
+  {
+    "name": "Mv",
+    "scope": "Workbook",
+    "reference": "STABILITY!$G$46",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$G$46",
+    "status": "VALID"
+  },
+  {
+    "name": "\u00d8",
+    "scope": "Workbook",
+    "reference": "DATA!$F$36",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$36",
+    "status": "VALID"
+  },
+  {
+    "name": "\u00d8b",
+    "scope": "Workbook",
+    "reference": "DATA!$F$40",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$40",
+    "status": "VALID"
+  },
+  {
+    "name": "OTM",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "PA",
+    "scope": "Workbook",
+    "reference": "STABILITY!#REF!",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "PP",
+    "scope": "Workbook",
+    "reference": "STABILITY!#REF!",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "PR",
+    "scope": "Workbook",
+    "reference": "STABILITY!$G$59",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$G$59",
+    "status": "VALID"
+  },
+  {
+    "name": "q",
+    "scope": "Workbook",
+    "reference": "DATA!$F$38",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$38",
+    "status": "VALID"
+  },
+  {
+    "name": "QB",
+    "scope": "Workbook",
+    "reference": "DATA!$F$42",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$42",
+    "status": "VALID"
+  },
+  {
+    "name": "QC",
+    "scope": "Workbook",
+    "reference": "DATA!$F$33",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$33",
+    "status": "VALID"
+  },
+  {
+    "name": "QS",
+    "scope": "Workbook",
+    "reference": "DATA!$F$39",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$39",
+    "status": "VALID"
+  },
+  {
+    "name": "S",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$39",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$39",
+    "status": "VALID"
+  },
+  {
+    "name": "SBB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$78",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$78",
+    "status": "VALID"
+  },
+  {
+    "name": "SBT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$101",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$101",
+    "status": "VALID"
+  },
+  {
+    "name": "SGK",
+    "scope": "Workbook",
+    "reference": "DATA!$F$46",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$46",
+    "status": "VALID"
+  },
+  {
+    "name": "SQK",
+    "scope": "Workbook",
+    "reference": "DATA!$F$45",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$45",
+    "status": "VALID"
+  },
+  {
+    "name": "SS",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$39",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$39",
+    "status": "VALID"
+  },
+  {
+    "name": "Tb",
+    "scope": "Workbook",
+    "reference": "DATA!$G$25",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$25",
+    "status": "VALID"
+  },
+  {
+    "name": "TN",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "TW",
+    "scope": "Workbook",
+    "reference": "DATA!$G$24",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$24",
+    "status": "VALID"
+  },
+  {
+    "name": "UMR",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$44",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$44",
+    "status": "VALID"
+  },
+  {
+    "name": "UMRBB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$84",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$84",
+    "status": "VALID"
+  },
+  {
+    "name": "UMRBT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$107",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$107",
+    "status": "VALID"
+  },
+  {
+    "name": "UMRR",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$44",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$44",
+    "status": "VALID"
+  },
+  {
+    "name": "VC",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$49",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$49",
+    "status": "VALID"
+  },
+  {
+    "name": "VCBB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$87",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$87",
+    "status": "VALID"
+  },
+  {
+    "name": "VCBT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$110",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$110",
+    "status": "VALID"
+  },
+  {
+    "name": "VCC",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$49",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$49",
+    "status": "VALID"
+  },
+  {
+    "name": "VL",
+    "scope": "Workbook",
+    "reference": "STABILITY!$D$46",
+    "resolved_sheet": "STABILITY",
+    "resolved_range": "$D$46",
+    "status": "VALID"
+  },
+  {
+    "name": "W",
+    "scope": "Workbook",
+    "reference": "DATA!$F$32",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$32",
+    "status": "VALID"
+  },
+  {
+    "name": "WGK",
+    "scope": "Workbook",
+    "reference": "DATA!$F$51",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$51",
+    "status": "VALID"
+  },
+  {
+    "name": "WQK",
+    "scope": "Workbook",
+    "reference": "DATA!$F$50",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$50",
+    "status": "VALID"
+  },
+  {
+    "name": "X",
+    "scope": "Workbook",
+    "reference": "DATA!$F$49",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$F$49",
+    "status": "VALID"
+  },
+  {
+    "name": "XX",
+    "scope": "Workbook",
+    "reference": "Diagrams!$B$11",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$B$11",
+    "status": "VALID"
+  },
+  {
+    "name": "YE",
+    "scope": "Workbook",
+    "reference": "DATA!$G$57",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$57",
+    "status": "VALID"
+  },
+  {
+    "name": "YFB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$D$72",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$D$72",
+    "status": "VALID"
+  },
+  {
+    "name": "YLG",
+    "scope": "Workbook",
+    "reference": "DATA!$G$60",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$60",
+    "status": "VALID"
+  },
+  {
+    "name": "YLQ",
+    "scope": "Workbook",
+    "reference": "DATA!$G$61",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$61",
+    "status": "VALID"
+  },
+  {
+    "name": "YP",
+    "scope": "Workbook",
+    "reference": "DATA!#REF!",
+    "resolved_sheet": "DATA",
+    "resolved_range": "#REF!",
+    "status": "BROKEN_REFERENCE"
+  },
+  {
+    "name": "YSG",
+    "scope": "Workbook",
+    "reference": "DATA!$G$58",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$58",
+    "status": "VALID"
+  },
+  {
+    "name": "YSQ",
+    "scope": "Workbook",
+    "reference": "DATA!$G$59",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$59",
+    "status": "VALID"
+  },
+  {
+    "name": "YW",
+    "scope": "Workbook",
+    "reference": "DATA!$G$62",
+    "resolved_sheet": "DATA",
+    "resolved_range": "$G$62",
+    "status": "VALID"
+  },
+  {
+    "name": "YY",
+    "scope": "Workbook",
+    "reference": "Diagrams!$C$87",
+    "resolved_sheet": "Diagrams",
+    "resolved_range": "$C$87",
+    "status": "VALID"
+  },
+  {
+    "name": "Z",
+    "scope": "Workbook",
+    "reference": "DESIGN!$E$42",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$E$42",
+    "status": "VALID"
+  },
+  {
+    "name": "ZBB",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$82",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$82",
+    "status": "VALID"
+  },
+  {
+    "name": "ZBT",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$105",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$105",
+    "status": "VALID"
+  },
+  {
+    "name": "ZZ",
+    "scope": "Workbook",
+    "reference": "DESIGN!$G$42",
+    "resolved_sheet": "DESIGN",
+    "resolved_range": "$G$42",
+    "status": "VALID"
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "status": "OPEN",
+  "purpose": "Define the engineering basis for the new retaining-wall calculation engine before implementing calculation formulas.",
+  "legacy_workbook": {
+    "status": "historical_reference_only",
+    "code_basis": "British Cement Association / Reinforced Concrete Council guidance",
+    "revision": "RCC61 v1.0",
+    "year": 1999,
+    "indian_code_basis_established": false
+  },
+  "calculations": {
+    "earth_pressure": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "Applicable Indian retaining-wall/geotechnical provisions"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "earth pressure condition",
+        "active/at-rest/passive applicability",
+        "soil friction-angle treatment",
+        "cohesion treatment",
+        "wall-soil interface assumptions",
+        "groundwater treatment",
+        "surcharge treatment",
+        "pressure resultant and point of application"
+      ]
+    },
+    "water_pressure": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "Applicable Indian geotechnical/structural provisions"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "groundwater level definition",
+        "hydrostatic pressure distribution",
+        "effective soil unit weight",
+        "drainage assumptions",
+        "water load combinations"
+      ]
+    },
+    "surcharge": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "IS 875 Part 2:1987 where applicable",
+        "project-specific imposed-load requirements"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "surcharge load categories",
+        "uniform surcharge",
+        "line/point loads if supported",
+        "load application height",
+        "load combinations"
+      ]
+    },
+    "weights": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "IS 875 Part 1:1987 where applicable"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "concrete unit weight",
+        "soil unit weight",
+        "water weight",
+        "soil-over-heel treatment",
+        "load eccentricity"
+      ]
+    },
+    "stability": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "Applicable foundation and retaining-wall provisions"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "sliding criterion",
+        "overturning criterion",
+        "bearing capacity",
+        "eccentricity",
+        "resultant location",
+        "load combinations",
+        "factor-of-safety methodology"
+      ]
+    },
+    "structural_design": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "IS 456:2000 with applicable amendments",
+        "Applicable retaining-wall provisions"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "design actions",
+        "flexure",
+        "shear",
+        "minimum reinforcement",
+        "development and anchorage",
+        "detailing",
+        "serviceability"
+      ]
+    },
+    "slenderness": {
+      "status": "OPEN",
+      "legacy_formula_available": false,
+      "new_requirement": true,
+      "required_decisions": [
+        "applicable effective-length provisions",
+        "support-condition model",
+        "segment-wise effective height",
+        "segment-wise slenderness criterion",
+        "multiple-prop treatment"
+      ]
+    },
+    "crack_width": {
+      "status": "OPEN",
+      "candidate_basis": [
+        "IS 456:2000 with applicable provisions"
+      ],
+      "legacy_formula_reuse_allowed": false,
+      "required_decisions": [
+        "serviceability load case",
+        "crack-width criterion",
+        "effective tension area",
+        "reinforcement spacing",
+        "bar diameter",
+        "exposure/durability requirements"
+      ]
+    }
+  },
+  "new_system_requirements": {
+    "arbitrary_wall_height": true,
+    "multiple_supports": true,
+    "segment_wise_slenderness": true,
+    "configurable_load_cases": true,
+    "traceable_results": true,
+    "legacy_limit_3_5m_inherited": false
+  },
+  "implementation_rule": "No engineering calculation formula shall be implemented until the applicable provision and calculation basis have been verified."
+}

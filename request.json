@@ -1,0 +1,51 @@
+﻿{
+  "name": "Two Prop Test Wall",
+  "description": "Multi-support integration test",
+  "unit_system": "SI",
+  "wall": {
+    "height": 9.0,
+    "top_thickness": 0.225,
+    "base_thickness": 0.35,
+    "toe_length": 1.675,
+    "heel_length": 1.675,
+    "base_width": 3.5,
+    "foundation_depth": 0.0,
+    "wall_type": "CANTILEVER",
+    "supports": []
+  },
+  "soil": {
+    "unit_weight": 20.0,
+    "friction_angle": 30.0,
+    "cohesion": 0.0,
+    "allowable_bearing_pressure": 150.0,
+    "soil_category": "BACKFILL",
+    "saturation_unit_weight": 13.33
+  },
+  "materials": {
+    "concrete_grade": "M25",
+    "concrete_density": 24.0,
+    "steel_grade": "Fe415",
+    "cover": 40.0
+  },
+  "supports": [
+  {
+    "elevation": 3.0,
+    "support_type": "PROP"
+  },
+  {
+    "elevation": 6.0,
+    "support_type": "PROP"
+  }
+],
+  "loads": [],
+  "groundwater": null,
+  "design_code": "IS 456",
+  "code_configuration": {
+    "structural_code": "IS 456",
+    "retaining_wall_code": "IS 14458",
+    "foundation_code": "IS 1904",
+    "seismic_code": "IS 1893",
+    "code_family": "STRUCTURAL"
+  },
+  "results": null
+}

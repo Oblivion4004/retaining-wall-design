@@ -1,0 +1,35 @@
+[
+  {
+    "sheet": "DATA",
+    "cell": "F32",
+    "label_context": "Wall height input / legacy parameter",
+    "current_value": 3500,
+    "unit_if_identifiable": "mm",
+    "defined_name": "H",
+    "formula_or_not": "NON_FORMULA",
+    "confidence": "HIGH",
+    "notes": "Workbook labels in DATA indicate input-driven wall geometry and are used repeatedly in formulas."
+  },
+  {
+    "sheet": "DATA",
+    "cell": "F33",
+    "label_context": "Concrete strength input",
+    "current_value": 30,
+    "unit_if_identifiable": "MPa",
+    "defined_name": "fcu",
+    "formula_or_not": "NON_FORMULA",
+    "confidence": "HIGH",
+    "notes": "Used with explicit validation checks for concrete strength range."
+  },
+  {
+    "sheet": "DATA",
+    "cell": "F36",
+    "label_context": "Earth pressure angle input",
+    "current_value": 30,
+    "unit_if_identifiable": "deg",
+    "defined_name": "\u00d8",
+    "formula_or_not": "NON_FORMULA",
+    "confidence": "HIGH",
+    "notes": "Defined name points to DATA!$F$36 and is used in Ka calculations."
+  }
+]
